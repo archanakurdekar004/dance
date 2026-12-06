@@ -1,0 +1,168 @@
+@import "../styles/tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-plum);
+    background-color: var(--color-canvas);
+    font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    color: var(--color-plum);
+    background-color: var(--color-canvas);
+    font-size: var(--text-body);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-cormorant), Georgia, serif;
+    color: var(--color-plum);
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+
+  /* Accessible keyboard focus states */
+  :focus-visible {
+    outline: 2px solid var(--color-lotus-accessible);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-rosewater-deep);
+    color: var(--color-plum);
+  }
+}
+
+/* Editorial Layout Helpers */
+.bkn-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter-page);
+}
+
+.bkn-section {
+  padding-block: var(--space-section);
+}
+
+.bkn-section-compact {
+  padding-block: var(--space-section-compact);
+}
+
+.bkn-label {
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+  font-size: var(--text-label);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-lotus-accessible);
+}
+
+.bkn-hero-title {
+  font-size: var(--text-hero);
+  line-height: 1.03;
+}
+
+.bkn-page-title {
+  font-size: var(--text-page);
+  line-height: 1.06;
+}
+
+.bkn-section-title {
+  font-size: var(--text-section);
+  line-height: 1.1;
+}
+
+.bkn-subheading {
+  font-size: var(--text-subheading);
+  line-height: 1.2;
+}
+
+/* Temple Arch Image Signature */
+.bkn-arch-frame {
+  border-radius: var(--radius-arch);
+  overflow: hidden;
+}
+
+/* Editorial Link Underline */
+.bkn-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-lotus-accessible);
+  transition: color var(--duration-fast) var(--ease-classical),
+    gap var(--duration-fast) var(--ease-classical);
+}
+
+.bkn-link-arrow:hover {
+  color: var(--color-lotus-hover);
+  gap: 0.75rem;
+}
+
+/* Subtle Reveal Animations (Prompt §09) */
+.bkn-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--duration-reveal) var(--ease-classical),
+    transform var(--duration-reveal) var(--ease-classical);
+}
+
+.bkn-reveal[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes bkn-stagger-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bkn-stagger-item {
+  animation: bkn-stagger-in 500ms var(--ease-classical) both;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .bkn-reveal,
+  .bkn-reveal[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .bkn-stagger-item {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

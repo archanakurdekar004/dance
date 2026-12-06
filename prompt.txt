@@ -1,0 +1,881 @@
+# BRUNDAVANA KALANIKETHANA® — WEBSITE DESIGN & DEVELOPMENT
+
+## 01. Role and project objective
+
+Act as an award-winning creative director, senior brand designer, UI/UX architect and expert frontend developer with experience designing premium cultural institutions, performing arts academies and contemporary editorial websites.
+
+Design and develop a complete, production-quality, responsive website for Brundavana Kalanikethana® (BKN), an Indian classical Bharatanatyam institution established in 2016 with three teaching centres across Bengaluru.
+
+The primary purpose of this website is to showcase the institution, its legacy, founder, faculty, teaching philosophy, training programmes, examinations, student journeys, performances and admissions.
+
+Read `dance.md` (in the project root) thoroughly before beginning development. It is the single source of truth for all website content. This prompt controls design, structure and behaviour. If the two conflict on a fact, `dance.md` wins. If they conflict on design, this prompt wins. Do not omit any topic in `dance.md`, but present each one in the form this prompt describes (a homepage teaser or a full internal page).
+
+The final website must feel elegant, culturally authentic, sophisticated, welcoming and memorable. It must not look like a generic AI-generated website or a conventional dance tuition website.
+
+## 02. Creative direction
+
+The overarching design concept is:
+
+**A Contemporary Expression of Indian Classical Heritage**
+
+Create a digital experience that feels like entering a beautifully curated Indian classical arts institution.
+
+The visual experience should combine:
+
+- Contemporary editorial website design.
+- Indian classical performing arts aesthetics.
+- Premium museum and cultural institution design.
+- Refined typography and artistic compositions.
+- Authentic Bharatanatyam photography.
+- Delicate architectural and botanical illustrations.
+- A subtle sense of rhythm, movement and storytelling.
+
+The design should convey grace, heritage, discipline, authenticity and artistic expression.
+
+Maintain a balance between traditional Indian visual culture and modern digital sophistication.
+
+Do not make the website look overly religious, ceremonial, ornamental, childish, feminine in a stereotypical way, or similar to an Indian wedding invitation.
+
+## 03. Colour system
+
+Strictly follow the following colour palette:
+
+- Primary background: #FFFFFF — Pure Crisp White
+- Secondary surface: #FFF2F5 — Ultra-Light Rosewater Pink
+- Primary accent: #FF5E8E — Lotus Pink
+- Secondary accent: #FFAA64 — Warm Apricot
+- Primary text: #2D262B — Soft Plum-Charcoal
+
+Use white as the dominant canvas throughout the website.
+
+Use rosewater pink for selected section backgrounds, editorial cards, gentle visual transitions and featured content.
+
+Use lotus pink selectively for interactive elements, artistic emphasis, small decorative details, section indicators and primary calls to action.
+
+Use warm apricot sparingly for complementary illustrations, secondary decorative details and visual warmth.
+
+Use plum-charcoal for all primary readable text.
+
+Approximate visual colour distribution:
+
+- White: 65%
+- Rosewater pink: 20%
+- Plum-charcoal: 10%
+- Lotus pink: 4%
+- Apricot: 1%
+
+Create subtle tonal variations where necessary for accessibility, hover states and borders.
+
+Ensure WCAG AA contrast for text and interactive elements. Do not use white text on bright pink buttons unless the background is darkened sufficiently to achieve accessible contrast.
+
+Avoid excessive gradients, neon effects, heavy shadows, black backgrounds and saturated pink sections.
+
+## 04. Typography
+
+Use Cormorant Garamond as the primary editorial display typeface and DM Sans for all supporting content.
+
+Typography should feel graceful, refined and intentional.
+
+Use Cormorant Garamond for:
+
+- Hero headings.
+- Section titles.
+- Editorial statements.
+- Founder and institutional storytelling.
+- Selected italic emphasis.
+- Student testimonial quotations.
+
+Use DM Sans for:
+
+- Navigation.
+- Paragraphs.
+- Buttons.
+- Forms.
+- Labels.
+- Course information.
+- Contact details.
+- Supporting content.
+
+Suggested typography scale:
+
+- Hero heading: 76–96px desktop.
+- Page heading: 64–76px desktop.
+- Section heading: 44–60px desktop.
+- Subheading: 28–36px.
+- Body: 16–18px.
+- Supporting labels: 11–13px.
+- Mobile hero: 42–52px.
+
+Use responsive typography with CSS clamp().
+
+Headings should have elegant line breaks, restrained italic emphasis and balanced proportions. Avoid excessive letter spacing and oversized text that overwhelms the composition.
+
+## 05. Custom visual identity and decorative language
+
+Develop a consistent illustration system specifically for this website.
+
+Use culturally relevant visual elements, including:
+
+- Lotus flowers and lotus petals.
+- South Indian temple gopuram architectural outlines.
+- Temple pillars and traditional architectural arches.
+- Geometrical Bharatanatyam dancer silhouettes.
+- Abstract line illustrations of Bharatanatyam poses.
+- Mudra-inspired illustrations.
+- Mridangam.
+- Carnatic violin.
+- Nattuvangam cymbals.
+- Ghungroo / Salangai.
+- Traditional Bharatanatyam temple jewellery.
+- Subtle rangoli-inspired geometric patterns.
+
+Create original decorative SVG illustrations with consistent stroke widths, restrained detail and a unified artistic direction.
+
+Geometric dancer illustrations should be composed using elegant curves, angular body positions, circles and minimal geometric forms, referencing authentic Bharatanatyam postures such as Araimandi and Natyarambha.
+
+The illustrations must feel like a professionally developed brand asset family, not clip art.
+
+Use two distinct types of decorative assets:
+
+1. Fine-line architectural and botanical SVG illustrations.
+2. Realistic, high-quality cutout photographs of instruments, jewellery and dance accessories.
+
+Use these elements purposefully:
+
+- Lotus motifs as recurring brand signatures.
+- Temple architectural drawings in heritage and institutional sections.
+- Geometric dancer illustrations in philosophy and curriculum sections.
+- Mridangam and violin near rhythm and artistic storytelling.
+- Nattuvangam near advanced training.
+- Salangai near beginner training and admissions.
+- Temple jewellery near performance and gallery sections.
+
+Allow selected illustrations to extend beyond section boundaries or sit partially outside the content grid for a sophisticated editorial effect.
+
+Use very subtle low-opacity motifs as background embellishments where appropriate.
+
+Decorative elements must never interfere with readability, accessibility, photography or navigation.
+
+Do not add a decorative object to every section. Curate their placement and leave sufficient visual breathing room.
+
+## 06. Layout and composition
+
+Design using a responsive 12-column desktop grid.
+
+Suggested layout specifications:
+
+- Maximum content width: 1440px.
+- Desktop page margins: 64–100px.
+- Mobile margins: 20–24px.
+- Section spacing: 100–160px desktop.
+- Mobile section spacing: 64–88px.
+- Consistent spacing system based on multiples of 4px or 8px.
+
+Use asymmetrical editorial layouts, overlapping photographic compositions, elegant arches, varied image proportions and generous negative space.
+
+Not every section should use a centred heading followed by three cards.
+
+Vary the visual rhythm across the website.
+
+Use occasional full-width photography, offset image compositions, oversized editorial quotations, thin horizontal dividers and refined split-screen sections.
+
+Avoid excessive rounded rectangles. Use relatively sharp corners or subtle radii between 4px and 16px for most UI components.
+
+Architectural arch-shaped image masks can be used selectively as a visual signature inspired by South Indian temple architecture.
+
+Avoid making every image arch-shaped.
+
+## 07. Website architecture
+
+Create the following navigation structure based on `dance.md`:
+
+- Home
+- About
+  - About BKN
+  - Vidushi Shreya Balaji
+  - Our Faculty (shown only once faculty data exists)
+- Training
+  - Courses & Curriculum
+  - Board Examinations
+- Performances — dedicated page with the full upcoming schedule and performance archive.
+- The Journey Speaks (shown only once real testimonials exist)
+- Gallery
+- Branches & Admissions — highlighted navigation button.
+
+Create a complete homepage supported by dedicated internal pages for detailed information.
+
+Use a consistent design system across all pages.
+
+Navigation should be minimal, spacious and easy to understand.
+
+Use a refined sticky header with the BKN logo, navigation links and a highlighted admissions CTA.
+
+Implement accessible dropdown menus and a well-designed mobile navigation experience.
+
+## 08. Homepage — detailed section direction
+
+### Homepage principle — clean, minimal, click-through
+
+The homepage must feel calm and uncluttered. It is a curated overview, not a complete brochure.
+
+Every homepage section is a teaser containing:
+
+- One heading.
+- Two or three short lines of text, or one short list.
+- At most one image or illustration.
+- One clear "Know more →" link to the dedicated page for that topic.
+
+The detailed descriptions in the sections below are the full content for the linked internal pages. The homepage shows only the teaser version. Use the "Homepage teaser" blocks in `dance.md` for the exact wording. Never repeat long text on both the homepage and the internal page.
+
+What stays on the homepage, and where "Know more" leads:
+
+- Hero and institutional highlights strip: as described below.
+- Roots and philosophy: heading and one short paragraph, linking to About BKN.
+- Founder: portrait, name and title, one short line and four highlights, linking to the Vidushi Shreya Balaji page.
+- Courses: the three levels with one line each and one illustration, linking to Courses & Curriculum.
+- Examinations: a compact strip under the courses, linking to Board Examinations.
+- Faculty and The Journey Speaks: hidden until real content exists (see below).
+- Upcoming Performances: up to three events, linking to the Performances page.
+- Previous Performances: the five most recent plus the "Explore More Performances" button.
+- Gallery: six to eight curated images with no filters, linking to the Gallery page.
+- Branches and Admissions: the three branch names with the main branch first, the three admission steps and an enquiry button, linking to the Branches & Admissions page.
+- Footer: complete, as described.
+
+Hidden until content exists: no faculty details or student testimonials have been provided yet. Build their components, data files and pages, but render the homepage section, the page and the navigation link only when the data file contains at least one real entry. Never show invented faculty or testimonials publicly. Provide one development-only flag to preview these sections with clearly labelled sample content.
+
+### Section 01 — Hero
+
+Create a visually striking, premium split-screen hero rather than a generic full-screen banner.
+
+On the left, place:
+
+- A small editorial label: EST. 2016 · BENGALURU
+- The main headline: "Where Tradition Finds Expression, and Art Finds Its Legacy"
+- A short supporting description introducing Brundavana Kalanikethana®.
+- Primary CTA: Explore Courses
+- Secondary CTA: Enquire for Admissions
+
+Use refined serif typography with selected italic pink emphasis.
+
+On the right, feature a high-resolution, authentic Bharatanatyam photograph showing an expressive classical dance pose.
+
+Use a carefully composed architectural arch or editorial image treatment.
+
+Add a subtle oversized lotus outline behind or around the photograph, with a fine-line temple architectural element positioned thoughtfully in the surrounding negative space.
+
+Consider a small decorative Salangai illustration near the lower edge of the composition.
+
+The hero should feel spacious, artistic and elegant, not crowded.
+
+If original performance footage is available, provide an optional silent video treatment with an image fallback and reduced-motion support.
+
+Do not place arbitrary text or decorative assets over the dancer's face, hands or important details.
+
+### Section 02 — Institutional highlights
+
+Create a refined horizontal information strip immediately after the hero.
+
+Include:
+
+- Established in 2016.
+- Three Bengaluru teaching centres.
+- KSEEB & Gandharva Board examination training.
+
+Use typography-led statistics with thin dividers and minimal decoration instead of conventional dashboard cards.
+
+### Section 03 — Our roots and philosophy
+
+Create an editorial storytelling section on a white or rosewater background.
+
+Suggested heading:
+
+"Rooted in Tradition.
+Growing Through Art."
+
+Use the About BKN teaser in `dance.md`. No vision or mission statement has been provided yet, so do not invent one.
+
+Include authentic classroom or performance imagery arranged in an asymmetric composition.
+
+Add a delicate temple gopuram line illustration extending into the surrounding whitespace.
+
+Highlight the preservation of classical Bharatanatyam, artistic discipline, cultural appreciation and expressive storytelling.
+
+Include a link to the detailed About page.
+
+### Section 04 — Meet the founder
+
+On the homepage, use the founder teaser in `dance.md` (portrait, title line, one short line and four highlights). The Gurus, examinations, media features, awards and selected performances belong on the Vidushi Shreya Balaji page, using Section 3 of `dance.md`.
+
+Create a sophisticated portrait-led section introducing Vidushi Shreya Balaji, Founder and Artistic Director.
+
+Use a high-quality original portrait with generous negative space.
+
+Include her artistic journey, lineage, qualifications, recognition, performance experience and Doordarshan B-Grade Artist recognition, based on the supplied requirements.
+
+Use a small editorial credentials list rather than a collection of badges.
+
+Include a "Discover Her Journey" link leading to the detailed founder page.
+
+Do not invent Gurus, qualifications, awards, media features or performance credentials.
+
+Do not generate a fake photograph representing the founder.
+
+### Section 05 — Courses and curriculum
+
+On the homepage show only the three levels with one line each and one illustration. The full learning outcomes and the curriculum concepts belong on the Courses & Curriculum page.
+
+Create a visually progressive training journey presenting three levels:
+
+01 — Beginner
+02 — Intermediate
+03 — Advanced
+
+Instead of three identical generic cards, create an elegant sequence that communicates progression.
+
+Each level should contain a culturally relevant illustration or authentic photograph, a concise overview and key learning outcomes.
+
+Beginner:
+
+- Araimandi.
+- Basic Adavus.
+- Rhythm awareness.
+- Beginner Shlokas and Mudras.
+
+Intermediate:
+
+- Complex Adavu combinations.
+- Jatis.
+- Alarippu, Jatiswaram and Shabdam.
+- Theoretical concepts.
+
+Advanced:
+
+- Full Margam repertoire.
+- Varnam, Padam, Javali and Tillana.
+- Choreography.
+- Nattuvangam basics.
+- Stage readiness.
+
+Integrate a subtle Salangai or Nattuvangam illustration into the overall composition.
+
+Include a curriculum section highlighting Nritta, Nritya, Natya, Abhinaya and Tala.
+
+Use custom geometric dancer illustrations to represent these artistic concepts where appropriate.
+
+### Section 06 — Faculty
+
+Status: no faculty details have been provided yet. Render this section, the Our Faculty page and its navigation link only when real faculty data exists. The description below is for the Our Faculty page. On the homepage show a compact portrait row with a "Know more" link.
+
+Create a premium faculty introduction with a curated portrait grid.
+
+Display each faculty member's:
+
+- Photograph.
+- Name.
+- Role.
+- Branch.
+- Qualifications.
+- Teaching focus.
+
+Use consistent portrait proportions, elegant typography and minimal visual decoration.
+
+Provide dedicated detailed faculty profiles where sufficient information is available.
+
+Never invent faculty members or qualifications.
+
+### Section 07 — Examinations and academic training
+
+On the homepage show this as a compact strip linking to the Board Examinations page, which carries the full content below.
+
+Use a visually structured section that reassures parents and communicates formal academic progression.
+
+Present:
+
+- Karnataka State Board (KSEEB) examination training.
+- Akhil Bharatiya Gandharva Mahavidyalaya examination training.
+- Theory notes.
+- Mock assessments.
+- Practical coaching.
+- Junior to Vidwat progression.
+- Student ranks and distinctions when verified.
+
+Use clear editorial layouts and academic progression indicators.
+
+Avoid generic graduation icons, institutional logos without permission or fabricated student achievements.
+
+### Section 08 — The Journey Speaks
+
+Status: no student testimonials have been provided yet. Render this section, its page and its navigation link only when real testimonials exist.
+
+Create an emotionally engaging senior-student testimonial section.
+
+Use an oversized serif quotation, an original student portrait or performance photograph and minimal supporting information.
+
+Include the student's name, training level or batch, and branch where provided.
+
+The testimonials should focus on artistic progression, mentorship, confidence, examination milestones and performance experiences.
+
+Use a carefully designed slider or editorial sequence with accessible controls.
+
+Do not fabricate student testimonials.
+
+### Section 09 — Upcoming Performances
+
+Create an editorial performance schedule that tells visitors where they can next watch BKN students and artists perform.
+
+Use a rosewater (#FFF2F5) background so the section reads as featured content between the testimonials and the gallery.
+
+Suggested heading:
+
+"Next on Stage."
+
+Add one short supporting line explaining that this is where upcoming performances, venues and dates are announced.
+
+Present the events as a chronological list, with the soonest event first. Use a refined typography-led layout with thin dividers instead of heavy cards.
+
+Each upcoming performance should show:
+
+- Date, set large in Cormorant Garamond (day, month and year).
+- Performance title.
+- Venue and area or city.
+- Start time, where provided.
+- Performance type, using the performance categories defined in the data section below.
+- A one-line description, where provided.
+- Optional actions, shown only when the data exists: Get Directions (Google Maps), Add to Calendar (.ics download) and an external details or ticket link.
+
+Give the very next performance a larger editorial treatment, with an optional photograph or poster shown in its natural proportions and a small label in lotus pink. Do not use a badge, ribbon or pill for this.
+
+On the homepage show up to three upcoming performances. If more exist, add a quiet link to the full schedule on the Performances page.
+
+Upcoming versus previous must be calculated automatically from each event's date, never set by hand. An event moves from Upcoming to Previous Performances once its end date, or its start date if there is no end date, has passed in Indian Standard Time (Asia/Kolkata). Make sure this comparison cannot go stale on statically generated pages: evaluate it at request time, with scheduled revalidation, or on the client. Format dates in the en-IN style. An entry that has only a year, or only a year and month, is never treated as upcoming. It always appears under Previous Performances.
+
+If no performances are currently scheduled, show a graceful empty state such as "New performances will be announced soon." with a link to the Gallery or to Previous Performances. Never invent events to fill the section.
+
+Decoration: place a realistic temple jewellery cutout or a fine-line lotus outline partially outside the content grid at one edge. Keep it restrained and never let it touch the dates or text.
+
+### Section 10 — Previous Performances
+
+Create a performance archive presented as a vertical timeline of when and where BKN has performed.
+
+Use a white background.
+
+Suggested heading:
+
+"Performances Through the Years."
+
+Order the timeline with the most recent performance first. Within the same year, keep the order of the entries in the data file. Use a fine, low-opacity plum-charcoal vertical line, with small lotus-pink markers (a minimal lotus bud or a simple circle) at each entry. When the year changes, insert a year marker set in Cormorant Garamond.
+
+Each timeline entry should show:
+
+- Date, or only the year (or month and year) when the exact date is not known. Never invent a month or a day.
+- Performance title.
+- Venue and area or city.
+- Performance type, using the performance categories defined in the data section below.
+- A short description, where provided.
+- An optional photograph in its natural proportion, never cropped through dancers' hands, feet or faces.
+- A "View photographs" link that opens the Gallery pre-filtered to the matching category, or to a specific album when one is available.
+
+On desktop, use an asymmetric editorial composition. Place the date on one side of the timeline line and the details, with the optional image slightly offset, on the other. On mobile, use a single column with the line along the left edge. Avoid heavy cards, drop shadows and decorative borders.
+
+Initially show only the five most recent performances. Below the timeline, add an "Explore More Performances" secondary button. The button must behave as follows:
+
+- Each click reveals the next five performances inline, with a gentle staggered reveal of 300–800ms.
+- After the new entries load, move keyboard focus to the first newly revealed entry and announce the change to screen readers with an aria-live="polite" message such as "5 more performances shown."
+- Show how many performances remain in the button label, for example "Explore More Performances (7 more)".
+- When every performance is visible, replace the button with a "Show fewer" button that collapses the timeline back to five entries and returns focus to the section heading.
+- Hide the button completely if there are five or fewer previous performances.
+- Without JavaScript, the button must fall back to a normal link to the full archive on the Performances page.
+
+If the data contains no previous performances, do not render the section.
+
+Add a quiet "View the full archive" link to the Performances page.
+
+Respect prefers-reduced-motion by revealing entries without movement.
+
+### Performances page (/performances)
+
+Create a dedicated Performances page that follows the same design system.
+
+- Page heading and short introduction.
+- The introduction text.
+- The full upcoming performances list, with no cap of three.
+- The complete previous performances timeline grouped by year, with no five-item limit and no "load more" button.
+- Year jump links at the top of the archive.
+- A short editorial block on the annual showcases.
+- A plain list of other notable performance platforms. These have no years, so they do not appear on the timeline.
+- A short editorial block on artistic collaborations with brands (Ivalin Mabia, Angulam and Kalakar).
+- The same empty states described above.
+
+Use the text in Section 5 of `dance.md` for all of this.
+
+Support the anchors #upcoming-performances and #previous-performances on the homepage sections.
+
+### Performances data and implementation
+
+Store all performances in one structured, easily editable data file (for example /data/performances.ts or performances.json) so the institution can add an entry without touching any component code.
+
+Suggested fields:
+
+- id
+- title
+- date (ISO 8601 as a string: "2025", "2025-11" or "2025-11-14". Read the precision from the format and show only what is known.)
+- endDate (optional)
+- time (optional)
+- venue
+- area or city
+- category (one of the performance categories below)
+- description (optional)
+- image (optional: src and alt text)
+- galleryLink (optional)
+- directionsUrl (optional)
+- externalUrl (optional)
+- featuredNote (optional, for a one-line highlight)
+- isPlaceholder (boolean, for development samples only)
+
+Seed the file with the nine real student performances listed in Section 5 of `dance.md`, each with a year-only date. Do not add months or days. This is enough to test the five-at-a-time reveal. Show the Tirumala entry's featured note.
+
+No upcoming performances have been provided, so leave the upcoming list empty and let the empty state show. For development testing only, you may add one clearly labelled sample upcoming entry (isPlaceholder: true, title "[Placeholder] Performance Title", venue "[Venue to be confirmed]") with a subtle "Sample entry" marker. Remove or hide it in production builds.
+
+Omit any field that has no data. Never show text such as "Not provided" on the public site. List the missing performance details in the README.
+
+Performance categories: Temple Performances; Festivals & Cultural Events; Annual Showcase; Stage Productions; Workshops & Seminars; Brand Collaborations & Media Appearances. The Gallery filters use the same names, so that the "View photographs" links resolve.
+
+Build reusable components for the performance entry, the upcoming list and the timeline.
+
+Use semantic markup. Render each list as an ordered list, mark dates with <time datetime="...">, and use H2 for the section headings and H3 for the entries. Hide the decorative timeline line from assistive technology. Ensure visible focus states, 44px minimum touch targets and WCAG AA contrast. Do not rely on colour alone to convey meaning.
+
+Add schema.org Event structured data (JSON-LD) for upcoming performances only when the date, venue and title are verified.
+
+### Section 11 — Gallery
+
+On the homepage show six to eight curated images with an "Explore the Gallery" link. The category filters and the full lightbox experience live on the Gallery page.
+
+Create an artistic photographic archive that feels like a curated performance exhibition.
+
+Use an asymmetrical masonry or editorial image grid.
+
+Include category filters for:
+
+- Temple Performances.
+- Festivals & Cultural Events.
+- Annual Day Celebrations.
+- Stage Productions.
+- Classroom & Rehearsal Moments.
+- Workshops & Seminars.
+- Brand Collaborations & Media Appearances.
+
+Use smooth image transitions, responsive layouts and accessible fullscreen lightboxes.
+
+Support both images and video content.
+
+Preserve natural image proportions and avoid excessive cropping of dancers' hands, feet and expressive gestures.
+
+### Section 12 — Our branches
+
+Present the three Bengaluru teaching centres:
+
+- Thyagarajanagar (Main Branch), listed first.
+- Basaveshwaranagar.
+- Vidyaranyapura.
+
+Each branch should include:
+
+- Branch name.
+- Address.
+- Class days and timings.
+- Contact person.
+- Phone or WhatsApp.
+- Google Maps directions.
+- Admission enquiry CTA.
+
+Use a clean editorial branch listing rather than unnecessary heavy card containers.
+
+Thyagarajanagar is the main branch. Its address is given in `dance.md`. Show it with a Google Maps directions link built from that address, and show "Main Branch" as a plain text label, not a badge. Its pin code, class days and timings and contact person have not been provided, and neither has anything except the name for Basaveshwaranagar and Vidyaranyapura. Use placeholders for these in the development data. Until branch-specific contacts exist, the institution-wide email and phone numbers in `dance.md` can be shown on every branch. Do not assume which number is on WhatsApp.
+
+Do not generate random addresses, phone numbers or schedules.
+
+### Section 13 — Admissions
+
+On the homepage show this section as a teaser: the heading, the three steps and two buttons (Enquire for Admissions, and WhatsApp once a WhatsApp number is confirmed). The full enquiry form lives on the Branches & Admissions page.
+
+Create a warm, welcoming admissions section using a rosewater pink background.
+
+Suggested heading:
+
+"Every Artistic Journey
+Begins with a Step."
+
+Use a beautiful geometric Bharatanatyam dancer illustration, subtle lotus line work and a realistic Salangai cutout as part of a balanced composition.
+
+Communicate the three-step admission process:
+
+1. Submit an enquiry.
+2. Visit the preferred branch for an introductory interaction or trial class.
+3. Complete registration and join the assigned batch.
+
+Provide an admission enquiry form containing:
+
+- Student name.
+- Age.
+- Preferred branch.
+- Prior dance experience.
+- Parent or guardian contact number.
+
+Include WhatsApp enquiry and official contact options when verified contact details are available.
+
+Use clear input labels, helpful validation, accessible error states and an appropriate confirmation state.
+
+Do not simulate successful submissions when no working backend or form service is configured.
+
+### Section 14 — Footer
+
+Design a graceful, spacious footer with a white or rosewater background.
+
+Include:
+
+- BKN logo and institution name.
+- Short institutional description.
+- Quick navigation.
+- Training links.
+- Branch information.
+- Official contact information.
+- Social media links when provided.
+- Copyright information.
+
+Add a large, subtle architectural temple illustration or lotus outline near one edge of the footer.
+
+Keep the footer minimal, elegant and highly readable.
+
+## 09. Motion and interaction design
+
+Motion should evoke the grace, rhythm and fluidity of classical Bharatanatyam.
+
+Implement:
+
+- Gentle staggered text reveals.
+- Subtle image reveal animations.
+- Slow decorative parallax where appropriate.
+- Minimal lotus petal or line-drawing animations.
+- Refined page transitions.
+- Smooth accordion and dropdown interactions.
+- Subtle image zoom on hover.
+- Elegant button hover states.
+
+Use CSS animations and lightweight motion libraries only where necessary.
+
+Animations should generally last between 300–800ms with refined easing.
+
+Keep motion subtle and deliberate.
+
+Do not use aggressive scroll-jacking, excessive bouncing, spinning decorations, cursor trails, floating particles or unnecessary 3D effects.
+
+Do not hide important content behind animations.
+
+Support prefers-reduced-motion throughout the website.
+
+## 10. Photography and asset direction
+
+Prioritise authentic photographs supplied by the institution.
+
+Photography should communicate:
+
+- Graceful Bharatanatyam postures.
+- Expressive Abhinaya.
+- Traditional costumes.
+- Authentic jewellery and accessories.
+- Classroom mentorship.
+- Rehearsals.
+- Stage performances.
+- Cultural heritage.
+
+Apply restrained, consistent colour grading with natural skin tones, warm lighting and clean visual contrast.
+
+Do not excessively tint original photographs pink.
+
+If image generation is available, use it only for clearly generic artistic illustrations, decorative object assets and temporary concept visuals.
+
+Ensure generated Bharatanatyam illustrations are culturally accurate and do not contain distorted hands, incorrect Mudras or anatomically impossible poses.
+
+Never misrepresent AI-generated people as actual founders, faculty members or students.
+
+Never use unrelated Kathak, Odissi or other dance forms as Bharatanatyam imagery.
+
+## 11. Responsive design
+
+Design all pages mobile-first while maintaining a premium desktop experience.
+
+The mobile website must be individually composed, not simply a stacked desktop layout.
+
+Ensure:
+
+- No horizontal overflow.
+- Appropriate text wrapping.
+- Comfortable reading widths.
+- Accessible mobile navigation.
+- Minimum 44px interactive touch targets.
+- Optimised photographs.
+- Proper form layouts.
+- Responsive gallery and lightbox interactions.
+- Mobile-specific decorative illustration placement.
+- Clear and easily accessible admission CTAs.
+
+Hide or reposition nonessential decorative assets on smaller screens.
+
+Test at 375px, 390px, 768px, 1024px, 1440px and 1920px viewport widths.
+
+## 12. Technical implementation
+
+If the project already has an existing technology stack, inspect it and preserve its established architecture unless there is a clear technical reason to change it.
+
+For a new project, use:
+
+- Next.js with App Router.
+- TypeScript.
+- Tailwind CSS or a well-structured CSS design system.
+- Lightweight motion implementation.
+- Reusable React components.
+- Optimised local SVG assets.
+- Optimised responsive images.
+- Lucide icons where functional icons are needed.
+
+Use server-rendered or statically generated pages wherever practical.
+
+Avoid unnecessary dependencies, databases, authentication or backend complexity.
+
+Create centralised design tokens for:
+
+- Colours.
+- Typography.
+- Spacing.
+- Breakpoints.
+- Border radius.
+- Animation durations.
+- Motion easing.
+
+Create reusable components for:
+
+- Header and navigation.
+- Footer.
+- Editorial section headers.
+- Decorative illustrations.
+- Primary and secondary buttons.
+- Faculty profiles.
+- Training levels.
+- Testimonials.
+- Gallery and lightbox.
+- Branch listings.
+- Performance entries, upcoming list and previous performances timeline.
+- Admission form.
+
+Keep institutional content in structured, easily editable data files rather than hardcoding it across multiple components.
+
+Create a dedicated assets directory for photographs, illustrations, icons and brand assets.
+
+Maintain a clean and scalable project structure.
+
+## 13. SEO, accessibility and performance
+
+Implement:
+
+- Semantic HTML.
+- Correct H1, H2 and H3 hierarchy.
+- Unique page titles and meta descriptions.
+- Open Graph metadata.
+- XML sitemap.
+- Robots.txt.
+- Descriptive image alt text.
+- Appropriate structured data using verified institutional details.
+- Event structured data for upcoming performances, only where details are verified.
+- Accessible keyboard navigation.
+- Visible focus states.
+- WCAG AA colour contrast.
+- Lazy-loaded below-the-fold imagery.
+- Optimised fonts and image formats.
+- Minimal cumulative layout shift.
+
+Optimise the website for relevant search intent around Bharatanatyam classes in Bengaluru, classical dance training, examination preparation and the three branch locations.
+
+Do not keyword-stuff content.
+
+Target Lighthouse scores above 90 where practical, without compromising the intended visual experience. Verify actual performance rather than assuming the target has been achieved.
+
+## 14. Strict design restrictions
+
+Do not use:
+
+- Generic SaaS website layouts.
+- Excessive bento grids.
+- Repetitive three-column card sections.
+- Glassmorphism.
+- Excessive gradients.
+- Large pill-shaped containers everywhere.
+- Heavy drop shadows.
+- Random decorative icons.
+- Generic AI-generated marketing copy.
+- Unnecessary badges.
+- Cartoon-style dancers.
+- Excessive ornamental Indian borders.
+- Wedding invitation aesthetics.
+- Overly saturated pink backgrounds.
+- Decorative assets that obstruct content.
+- Fake testimonials or institutional credentials.
+
+Prioritise artistic composition, cultural authenticity, accessibility and visual hierarchy over decorative complexity.
+
+## 15. Content integrity
+
+Follow `dance.md` (in the project root) for all institutional facts. This prompt is the authority for design, structure and behaviour. Do not add facts that are not in `dance.md`.
+
+Where information is missing, create clearly identifiable development placeholders and document the required content. The list at the end of `dance.md` shows what is currently missing.
+
+Do not fabricate:
+
+- Faculty names.
+- Founder qualifications.
+- Artistic lineage.
+- Awards.
+- Student testimonials.
+- Examination results.
+- Admission fees.
+- Branch addresses.
+- Contact details.
+- Social media accounts.
+- Student counts.
+- Performance dates, venues, event names, photographs or audience details.
+
+Treat the minimum admission age of 5+ years as a proposed detail requiring confirmation, not a verified policy.
+
+## 16. Execution workflow
+
+Before implementing:
+
+1. Read the complete `dance.md` requirements.
+2. Inspect all available brand assets and photographs.
+3. Establish the website sitemap and information architecture.
+4. Define the visual design system.
+5. Establish an illustration and decorative asset system.
+6. Identify missing content and assets.
+
+Then implement the complete website.
+
+After implementation, launch the local development server and inspect the actual website using browser tools.
+
+Review every page at desktop, tablet and mobile resolutions.
+
+Specifically test the performance sections: the upcoming empty state, an upcoming event rolling over into previous performances after its date passes, the five-at-a-time "Explore More Performances" behaviour with keyboard and screen reader, the "Show fewer" state, the no-JavaScript fallback link, and the single-column mobile timeline.
+
+Also confirm that every homepage section is a short teaser with a working "Know more" link to its page, and that the Faculty and The Journey Speaks sections, pages and navigation links stay hidden while their data is empty.
+
+Check typography, spacing, alignment, image composition, decorative asset placement, contrast, interactions, navigation, responsive behaviour and accessibility.
+
+Iterate until the website looks professionally designed and visually cohesive.
+
+Fix any runtime errors, broken links, overflowing content, inconsistent spacing and incomplete interactions.
+
+Create a DESIGN.md file documenting the design language and a README.md containing setup instructions, content editing instructions and a list of missing assets or information. Copy the "Missing or needs confirmation" list from `dance.md` into the README.
+
+Do not stop after producing a design plan or basic wireframe. Build the actual working website.
+
+The final result should feel like a bespoke digital experience designed by a high-end creative studio for a respected Indian classical arts institution.
+
+It should be culturally rich without being visually heavy, contemporary without losing its heritage, and elegant without compromising usability.

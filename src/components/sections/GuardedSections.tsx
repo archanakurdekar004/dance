@@ -20,6 +20,9 @@ export function FacultyHomeTeaser({
 
   if (entries.length === 0) return null;
 
+  const isSingle = entries.length === 1;
+  const href = previewSample ? "/faculty?preview=sample" : "/faculty";
+
   return (
     <section
       aria-labelledby="faculty-home-heading"
@@ -29,42 +32,89 @@ export function FacultyHomeTeaser({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <p className="bkn-label mb-3">
-              Faculty {previewSample && facultyData.length === 0 ? "· Sample Preview" : ""}
+              Faculty{" "}
+              {previewSample && facultyData.length === 0
+                ? "· Sample Preview"
+                : ""}
             </p>
             <h2
               id="faculty-home-heading"
               className="bkn-section-title font-serif text-[#2D262B]"
             >
-              Mentors &amp; Teachers.
+              Our Faculty.
             </h2>
           </div>
-          <Link
-            href={previewSample ? "/faculty?preview=sample" : "/faculty"}
-            className="bkn-link-arrow"
-          >
+          <Link href={href} className="bkn-link-arrow shrink-0">
             <span>Know more</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {entries.map((member) => (
-            <article key={member.id} className="group">
-              <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5] mb-4 aspect-[4/5] relative">
+        {isSingle ? (
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center border-t border-[#2D262B]/10 pt-8">
+            <div className="md:col-span-4 lg:col-span-3">
+              <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5] max-w-xs">
                 <Image
-                  src={member.photo.src}
-                  alt={member.photo.alt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover object-top"
+                  src={entries[0].photo.src}
+                  alt={entries[0].photo.alt}
+                  width={640}
+                  height={960}
+                  sizes="(max-width: 768px) 80vw, 25vw"
+                  className="w-full h-auto max-h-[380px] object-contain mx-auto"
                 />
               </div>
-              <h3 className="font-serif text-2xl text-[#2D262B]">{member.name}</h3>
-              <p className="text-sm text-[#B52754] mt-0.5">{member.role}</p>
-              <p className="text-sm text-[#574C54] mt-1">{member.branch}</p>
-            </article>
-          ))}
-        </div>
+            </div>
+            <div className="md:col-span-8 lg:col-span-9 max-w-2xl">
+              <h3 className="font-serif text-3xl sm:text-4xl text-[#2D262B]">
+                {entries[0].name}
+              </h3>
+              <p className="mt-1 text-sm uppercase tracking-[0.12em] text-[#B52754] font-medium">
+                {entries[0].role}
+                {entries[0].branch ? ` · ${entries[0].branch}` : ""}
+              </p>
+              <p className="mt-4 text-[15px] text-[#2D262B]/85">
+                <strong className="font-medium">Qualifications:</strong>{" "}
+                {entries[0].qualifications}
+              </p>
+              <p className="mt-3 text-[#574C54] leading-relaxed">
+                {entries[0].shortBio}
+              </p>
+              <div className="mt-5">
+                <Link href={href} className="bkn-link-arrow">
+                  <span>View full faculty profile</span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            {entries.map((member) => (
+              <article key={member.id} className="group">
+                <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5] mb-4">
+                  <Image
+                    src={member.photo.src}
+                    alt={member.photo.alt}
+                    width={640}
+                    height={900}
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="w-full h-auto max-h-[360px] object-contain mx-auto"
+                  />
+                </div>
+                <h3 className="font-serif text-2xl text-[#2D262B]">
+                  {member.name}
+                </h3>
+                <p className="text-sm text-[#B52754] mt-0.5">{member.role}</p>
+                {member.branch && (
+                  <p className="text-sm text-[#574C54] mt-1">{member.branch}</p>
+                )}
+                <p className="text-sm text-[#574C54] mt-2 line-clamp-2">
+                  {member.qualifications}
+                </p>
+              </article>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

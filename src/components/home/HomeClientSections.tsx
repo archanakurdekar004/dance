@@ -246,6 +246,9 @@ export function HomePageContent() {
             </div>
           </section>
 
+          {/* SECTION 06 — FACULTY (Placed right after Founder, before Structured Training) */}
+          <FacultyHomeTeaser previewSample={previewSample} />
+
           {/* SECTION 05 & 07 — COURSES & EXAMINATIONS (Teaser) */}
           <section
             aria-labelledby="courses-heading"
@@ -328,10 +331,7 @@ export function HomePageContent() {
             </div>
           </section>
 
-          {/* SECTION 06 — FACULTY (Hidden until real data exists or previewSample) */}
-          <FacultyHomeTeaser previewSample={previewSample} />
-
-          {/* SECTION 08 — THE JOURNEY SPEAKS (Hidden until real data exists or previewSample) */}
+          {/* SECTION 08 — THE JOURNEY SPEAKS */}
           <TestimonialsHomeTeaser previewSample={previewSample} />
 
           {/* SECTION 09 — UPCOMING PERFORMANCES (#FFF2F5) */}

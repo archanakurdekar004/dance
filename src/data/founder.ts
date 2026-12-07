@@ -20,7 +20,7 @@ export const founderData = {
   teaserHighlights: [
     "Began Bharatanatyam at the age of six.",
     "Rangapravesha at Gayana Samaja, Bengaluru, 2015.",
-    "Second Rank in the Post-Vidwat examination.",
+    "Excelled in pre Vidwat and Post-Vidwat examination with appreciation .",
     "Selected as a B-Grade Artist of Doordarshan, 2024.",
   ],
   teaserCtaLabel: "Discover Her Journey",
@@ -57,7 +57,7 @@ export const founderData = {
   learningAndExcellence: [
     "Distinction in both Junior and Senior Bharatanatyam examinations conducted by the Karnataka Secondary Education Board.",
     "Completed the Praveshika Poorna examination conducted by Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune.",
-    "Second Rank in the Post-Vidwat examination.",
+    "Excelled in pre vidwat and Post-Vidwat examination with appreciation.",
     "Rangapravesha held at the prestigious Gayana Samaja, Bengaluru, in 2015, receiving appreciation from eminent personalities and stalwarts of the performing arts fraternity.",
   ],
   performancesAndRecognition: [

@@ -90,7 +90,7 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
   const trainingItems = [
     { label: "Courses & Curriculum", href: `/training/courses${previewSuffix}` },
     {
-      label: "Board Examinations",
+      label: "Examinations",
       href: `/training/examinations${previewSuffix}`,
     },
   ];
@@ -98,20 +98,17 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
   return (
     <header
       ref={headerRef}
-      className={`${
-        isHome ? "fixed top-0 left-0 right-0" : "sticky top-0 w-full"
-      } z-40 transition-all duration-300 ${
-        isOverDarkHero
+      className={`${isHome ? "fixed top-0 left-0 right-0" : "sticky top-0 w-full"
+        } z-40 transition-all duration-300 ${isOverDarkHero
           ? hasScrolledTop
             ? "bg-[#0C090B]/75 backdrop-blur-sm border-b border-white/10"
             : "bg-gradient-to-b from-[#0C090B]/75 via-[#0C090B]/35 to-transparent border-b border-white/10"
           : "bg-white/95 backdrop-blur-sm border-b border-[#2D262B]/10"
-      }`}
+        }`}
     >
       <div
-        className={`bkn-container flex items-center justify-between transition-all duration-300 ${
-          isOverDarkHero ? "h-24" : "h-20"
-        }`}
+        className={`bkn-container flex items-center justify-between transition-all duration-300 ${isOverDarkHero ? "h-24" : "h-20"
+          }`}
       >
         {/* Brand Mark */}
         <Link
@@ -119,9 +116,8 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
           className="flex items-center gap-3.5 min-h-[44px] py-1 group"
         >
           <div
-            className={`relative shrink-0 overflow-hidden transition-all duration-300 ${
-              isOverDarkHero ? "w-14 h-14 sm:w-16 sm:h-16" : "w-11 h-11"
-            }`}
+            className={`relative shrink-0 overflow-hidden transition-all duration-300 ${isOverDarkHero ? "w-14 h-14 sm:w-16 sm:h-16" : "w-11 h-11"
+              }`}
           >
             <Image
               src={
@@ -132,26 +128,23 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
               alt="Brundavana Kalanikethana crest"
               fill
               sizes="64px"
-              className={`object-contain ${
-                isOverDarkHero ? "" : "mix-blend-multiply"
-              }`}
+              className={`object-contain ${isOverDarkHero ? "" : "mix-blend-multiply"
+                }`}
               priority
             />
           </div>
           <div className="flex flex-col leading-tight">
             <span
-              className={`font-serif text-lg sm:text-xl font-semibold tracking-tight transition-colors ${
-                isOverDarkHero
+              className={`font-serif text-lg sm:text-xl font-semibold tracking-tight transition-colors ${isOverDarkHero
                   ? "text-white group-hover:text-[#FF8DB0]"
                   : "text-[#2D262B] group-hover:text-[#B52754]"
-              }`}
+                }`}
             >
               Brundavana Kalanikethana<sup className="text-[10px] ml-0.5">®</sup>
             </span>
             <span
-              className={`text-[11px] uppercase tracking-[0.14em] transition-colors ${
-                isOverDarkHero ? "text-white/75" : "text-[#746770]"
-              }`}
+              className={`text-[11px] uppercase tracking-[0.14em] transition-colors ${isOverDarkHero ? "text-white/75" : "text-[#746770]"
+                }`}
             >
               Institute of Bharatanatyam
             </span>
@@ -165,15 +158,14 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
         >
           <Link
             href={`/${previewSuffix}`}
-            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${
-              pathname === "/"
+            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${pathname === "/"
                 ? isOverDarkHero
                   ? "text-[#FF8DB0] font-medium"
                   : "text-[#B52754] font-medium"
                 : isOverDarkHero
                   ? "text-white/90 hover:text-[#FF8DB0]"
                   : "text-[#2D262B] hover:text-[#B52754]"
-            }`}
+              }`}
           >
             Home
           </Link>
@@ -191,19 +183,17 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
               onClick={() =>
                 setOpenDropdown(openDropdown === "about" ? null : "about")
               }
-              className={`px-3 py-2 min-h-[44px] inline-flex items-center gap-1 text-[15px] transition-colors ${
-                ["/about", "/founder", "/faculty"].includes(pathname)
+              className={`px-3 py-2 min-h-[44px] inline-flex items-center gap-1 text-[15px] transition-colors ${["/about", "/founder", "/faculty"].includes(pathname)
                   ? "text-[#B52754] font-medium"
                   : isOverDarkHero
                     ? "text-white/90 hover:text-[#FF8DB0]"
                     : "text-[#2D262B] hover:text-[#B52754]"
-              }`}
+                }`}
             >
               <span>About</span>
               <ChevronDown
-                className={`w-4 h-4 transition-transform duration-200 ${
-                  openDropdown === "about" ? "rotate-180" : ""
-                }`}
+                className={`w-4 h-4 transition-transform duration-200 ${openDropdown === "about" ? "rotate-180" : ""
+                  }`}
                 aria-hidden="true"
               />
             </button>
@@ -238,19 +228,17 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
               onClick={() =>
                 setOpenDropdown(openDropdown === "training" ? null : "training")
               }
-              className={`px-3 py-2 min-h-[44px] inline-flex items-center gap-1 text-[15px] transition-colors ${
-                pathname.startsWith("/training")
+              className={`px-3 py-2 min-h-[44px] inline-flex items-center gap-1 text-[15px] transition-colors ${pathname.startsWith("/training")
                   ? "text-[#B52754] font-medium"
                   : isOverDarkHero
                     ? "text-white/90 hover:text-[#FF8DB0]"
                     : "text-[#2D262B] hover:text-[#B52754]"
-              }`}
+                }`}
             >
               <span>Training</span>
               <ChevronDown
-                className={`w-4 h-4 transition-transform duration-200 ${
-                  openDropdown === "training" ? "rotate-180" : ""
-                }`}
+                className={`w-4 h-4 transition-transform duration-200 ${openDropdown === "training" ? "rotate-180" : ""
+                  }`}
                 aria-hidden="true"
               />
             </button>
@@ -274,13 +262,12 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
 
           <Link
             href={`/performances${previewSuffix}`}
-            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${
-              pathname === "/performances"
+            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${pathname === "/performances"
                 ? "text-[#B52754] font-medium"
                 : isOverDarkHero
                   ? "text-white/90 hover:text-[#FF8DB0]"
                   : "text-[#2D262B] hover:text-[#B52754]"
-            }`}
+              }`}
           >
             Performances
           </Link>
@@ -288,13 +275,12 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
           {showTestimonials && (
             <Link
               href={`/testimonials${previewSuffix}`}
-              className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${
-                pathname === "/testimonials"
+              className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${pathname === "/testimonials"
                   ? "text-[#B52754] font-medium"
                   : isOverDarkHero
                     ? "text-white/90 hover:text-[#FF8DB0]"
                     : "text-[#2D262B] hover:text-[#B52754]"
-              }`}
+                }`}
             >
               The Journey Speaks
             </Link>
@@ -302,13 +288,12 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
 
           <Link
             href={`/gallery${previewSuffix}`}
-            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${
-              pathname === "/gallery"
+            className={`px-3 py-2 min-h-[44px] inline-flex items-center text-[15px] transition-colors ${pathname === "/gallery"
                 ? "text-[#B52754] font-medium"
                 : isOverDarkHero
                   ? "text-white/90 hover:text-[#FF8DB0]"
                   : "text-[#2D262B] hover:text-[#B52754]"
-            }`}
+              }`}
           >
             Gallery
           </Link>
@@ -324,11 +309,10 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
         {/* Mobile Menu Toggle */}
         <button
           type="button"
-          className={`lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-[6px] transition-colors ${
-            isOverDarkHero
+          className={`lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-[6px] transition-colors ${isOverDarkHero
               ? "text-white hover:bg-white/10"
               : "text-[#2D262B] hover:bg-[#FFF2F5]"
-          }`}
+            }`}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-drawer"

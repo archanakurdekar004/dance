@@ -23,7 +23,7 @@ export default function ExaminationsPage() {
           <div className="bkn-container">
             <p className="bkn-label mb-4">Academic Progression</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
-              Board{" "}
+
               <em className="italic font-normal text-[#B52754]">Examinations</em>
             </h1>
             <p className="mt-6 text-lg text-[#574C54] max-w-2xl leading-relaxed">

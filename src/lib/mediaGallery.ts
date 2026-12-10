@@ -11,9 +11,7 @@ const PREFERRED_FOLDER_ORDER = [
   "brand-collab",
   "classes",
   "exams",
-  "founder",
-  "faculty",
-  "testimonials",
+
   "upcoming",
 ];
 

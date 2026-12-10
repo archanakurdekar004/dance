@@ -37,7 +37,7 @@ export const founderData = {
       alt: "Vidushi Smt. Shreya Balaji seated gracefully with a pink lotus blossom in classical Bharatanatyam attire",
     },
     abhinayaMonochrome: {
-      src: "/media/founder/performance 2.jpg",
+      src: "/media/founder/performance 2.jpeg",
       alt: "Expressive monochrome close-up of Vidushi Smt. Shreya Balaji demonstrating classical Bharatanatyam eye and hand mudras",
     },
     awardMentorship: {

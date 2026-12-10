@@ -101,8 +101,8 @@ export function HomePageContent() {
             <div className="bkn-container">
               <dl
                 className={`grid grid-cols-1 ${siteConfig.highlights.length === 2
-                    ? "md:grid-cols-2"
-                    : "md:grid-cols-3"
+                  ? "md:grid-cols-2"
+                  : "md:grid-cols-3"
                   } divide-y md:divide-y-0 md:divide-x divide-[#2D262B]/12`}
               >
                 {siteConfig.highlights.map((item, idx) => (

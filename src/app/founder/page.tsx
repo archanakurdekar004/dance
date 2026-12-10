@@ -167,6 +167,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
+                  <p className="text-sm leading-relaxed text-[#574C54] ">Performance at the Mangalavadya book release ceremony at Gandhi Bhavan</p>
                 </div>
 
                 {/* Second Image */}
@@ -178,6 +179,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
+                  <p className="text-sm leading-relaxed text-[#574C54]" >Performance at the International Aryabhatta Award</p>
                 </div>
               </div>
             </div>

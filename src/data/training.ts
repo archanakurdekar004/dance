@@ -131,9 +131,9 @@ export const trainingData = {
       "Brundavana Kalanikethana prepares students for recognised state and national classical dance examinations through disciplined practical coaching, structured theory notes and mock assessments.",
     boards: [
       {
-        name: "Karnataka State Board (KSGHU)",
+        name: "Karnataka State Dr. Gangubai Hangal Music and Performing Arts University (KSGHU)",
         detail:
-          "Structured examination preparation across the Karnataka Secondary Education Examination Board classical dance syllabus, supporting steady academic progression from Junior through Vidwat levels.",
+          "Structured examination preparation aligned with the KSGHU classical dance syllabus, supporting steady academic progression from Junior through Vidwat levels.",
       },
       {
         name: "Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune",
@@ -169,7 +169,7 @@ export const trainingData = {
         alt: "Vidushi Shreya Balaji with BKN students in traditional practice sarees ahead of examinations",
       },
       {
-        src: "/media/exams/exam-group-corridor.jpg",
+        src: "/media/exams/examcircle.jpeg",
         alt: "BKN senior examination candidates dressed in colourful classical practice sarees",
       },
     ],

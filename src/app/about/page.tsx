@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Instagram } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
-import { TempleGopuram } from "@/components/illustrations/BknIllustrations";
+import {
+  LotusOutline,
+  TempleGopuram,
+} from "@/components/illustrations/BknIllustrations";
 
 export const metadata: Metadata = {
   title: "About BKN",
@@ -96,6 +99,46 @@ export default function AboutPage() {
                     className="w-full h-auto max-h-[250px] object-contain"
                   />
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Compact Instagram Spotlight */}
+        <section className="bg-white py-10 lg:py-12 border-t border-[#2D262B]/10">
+          <div className="bkn-container">
+            <div className="relative overflow-hidden rounded-[12px] border border-[#B52754]/20 bg-gradient-to-r from-[#FFF2F5] via-[#FFF7F2] to-[#FFF2F5] px-6 py-8 sm:px-10 sm:py-9">
+              <div
+                className="pointer-events-none select-none hidden sm:block absolute -right-10 -bottom-8 w-44 text-[#FF5E8E]/20"
+                aria-hidden="true"
+              >
+                <LotusOutline className="w-full h-auto" />
+              </div>
+
+              <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div className="max-w-xl">
+                  <p className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] font-semibold text-[#B52754] mb-2">
+                    <Instagram className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>@brundavan.dance</span>
+                  </p>
+                  <h2 className="font-serif text-2xl sm:text-3xl text-[#2D262B]">
+                    Glimpses Beyond the Stage.
+                  </h2>
+                  <p className="mt-2 font-serif italic text-lg sm:text-xl text-[#574C54]">
+                    &ldquo;Where daily adavus, quiet rehearsals and stage moments come alive.&rdquo;
+                  </p>
+                </div>
+
+                <a
+                  href="https://www.instagram.com/brundavan.dance?avpt=em02am4yemtjc2I4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3 rounded-[6px] bg-[#B52754] text-white text-[15px] font-medium hover:bg-[#991D44] transition-colors shrink-0 border-b-2 border-[#FFAA64]"
+                >
+                  <Instagram className="w-4 h-4" aria-hidden="true" />
+                  <span>Follow us on Instagram</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                </a>
               </div>
             </div>
           </div>

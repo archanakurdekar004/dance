@@ -88,6 +88,11 @@ export const siteConfig = {
      * Example once confirmed: "919739763242"
      */
     whatsappNumber: "",
-    socialLinks: [] as { label: string; url: string }[],
+    socialLinks: [
+      {
+        label: "Instagram (@brundavan.dance)",
+        url: "https://www.instagram.com/brundavan.dance?avpt=em02am4yemtjc2I4",
+      },
+    ] as { label: string; url: string }[],
   },
 } as const;

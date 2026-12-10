@@ -107,16 +107,16 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
         }`}
     >
       <div
-        className={`bkn-container flex items-center justify-between transition-all duration-300 ${isOverDarkHero ? "h-24" : "h-20"
+        className={`bkn-container flex items-center justify-between transition-all duration-300 ${isOverDarkHero ? "h-28 sm:h-32" : "h-20"
           }`}
       >
         {/* Brand Mark */}
         <Link
           href={`/${previewSuffix}`}
-          className="flex items-center gap-3.5 min-h-[44px] py-1 group"
+          className="flex items-center gap-4 min-h-[44px] py-1 group"
         >
           <div
-            className={`relative shrink-0 overflow-hidden transition-all duration-300 ${isOverDarkHero ? "w-14 h-14 sm:w-16 sm:h-16" : "w-11 h-11"
+            className={`relative shrink-0 overflow-hidden transition-all duration-300 ${isOverDarkHero ? "w-20 h-20 sm:w-24 sm:h-24" : "w-11 h-11"
               }`}
           >
             <Image
@@ -127,7 +127,7 @@ export function SiteHeader({ previewSample = false }: SiteHeaderProps) {
               }
               alt="Brundavana Kalanikethana crest"
               fill
-              sizes="64px"
+              sizes={isOverDarkHero ? "96px" : "44px"}
               className={`object-contain ${isOverDarkHero ? "" : "mix-blend-multiply"
                 }`}
               priority

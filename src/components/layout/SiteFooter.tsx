@@ -143,7 +143,7 @@ export function SiteFooter({ previewSample = false }: SiteFooterProps) {
                   href={`/training/examinations${previewSuffix}`}
                   className="text-[#2D262B] hover:text-[#B52754] transition-colors"
                 >
-                  Board Examinations (KSEEB &amp; Gandharva)
+                  Examinations (KSGHU &amp; Gandharva)
                 </Link>
               </li>
               <li>
@@ -194,19 +194,30 @@ export function SiteFooter({ previewSample = false }: SiteFooterProps) {
                   </a>
                 </li>
               ))}
-              <li className="pt-1">
-                <a
-                  href={branchesData[0].mapsQuery}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-start gap-2.5 text-[14px] text-[#574C54] hover:text-[#B52754] transition-colors"
-                >
-                  <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-[#B52754]" aria-hidden="true" />
-                  <span>
-                    Main Branch: {branchesData[0].address}
-                  </span>
-                </a>
-              </li>
+              {branchesData[0]?.address && (
+                <li className="pt-1">
+                  {branchesData[0].mapsQuery ? (
+                    <a
+                      href={branchesData[0].mapsQuery}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-start gap-2.5 text-[14px] text-[#574C54] hover:text-[#B52754] transition-colors"
+                    >
+                      <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-[#B52754]" aria-hidden="true" />
+                      <span>
+                        Main Branch: {branchesData[0].address}
+                      </span>
+                    </a>
+                  ) : (
+                    <span className="inline-flex items-start gap-2.5 text-[14px] text-[#574C54]">
+                      <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-[#B52754]" aria-hidden="true" />
+                      <span>
+                        Main Branch: {branchesData[0].address}
+                      </span>
+                    </span>
+                  )}
+                </li>
+              )}
             </ul>
             {siteConfig.contact.socialLinks.length > 0 && (
               <div className="mt-5 flex flex-wrap gap-3">

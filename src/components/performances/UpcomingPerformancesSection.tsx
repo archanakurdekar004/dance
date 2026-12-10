@@ -52,13 +52,7 @@ export function UpcomingPerformancesSection({
         className="pointer-events-none select-none hidden xl:block absolute -right-12 top-12 w-56 opacity-90"
         aria-hidden="true"
       >
-        <Image
-          src="/assets/cutouts/temple-jewellery.jpg"
-          alt=""
-          width={280}
-          height={280}
-          className="w-full h-auto mix-blend-multiply"
-        />
+
       </div>
       <div
         className="pointer-events-none select-none hidden md:block xl:hidden absolute -right-16 bottom-6 w-56 text-[#B52754]/15"
@@ -111,8 +105,7 @@ export function UpcomingPerformancesSection({
             Next on Stage.
           </h2>
           <p className="mt-4 text-[#574C54]">
-            Upcoming Bharatanatyam presentations, festival appearances and
-            institutional stages featuring BKN students and artists.
+            Upcoming Bharatanatyam presentations, festival appearances.
           </p>
         </div>
 
@@ -147,6 +140,26 @@ export function UpcomingPerformancesSection({
                 const icsUri = buildPerformanceIcsDataUri(item);
                 const isLead = idx === 0;
 
+                if (item.posterOnly && item.image) {
+                  return (
+                    <li key={item.id} className="py-6 lg:py-8">
+                      <h3 className="sr-only">{item.title}</h3>
+                      <time dateTime={item.date} className="sr-only">
+                        {formatted.primary}
+                      </time>
+                      <div className="max-w-[240px] sm:max-w-[280px] overflow-hidden rounded-[8px] border border-[#2D262B]/12 bg-white">
+                        <Image
+                          src={item.image.src}
+                          alt={item.image.alt}
+                          width={1024}
+                          height={1536}
+                          className="w-full h-auto object-contain"
+                        />
+                      </div>
+                    </li>
+                  );
+                }
+
                 return (
                   <li
                     key={item.id}
@@ -168,11 +181,10 @@ export function UpcomingPerformancesSection({
                         )}
                         <time
                           dateTime={item.date}
-                          className={`block font-serif text-[#2D262B] ${
-                            isLead
+                          className={`block font-serif text-[#2D262B] ${isLead
                               ? "text-4xl sm:text-5xl leading-none"
                               : "text-3xl leading-tight"
-                          }`}
+                            }`}
                         >
                           {formatted.primary}
                         </time>
@@ -189,9 +201,8 @@ export function UpcomingPerformancesSection({
                           {item.category}
                         </p>
                         <h3
-                          className={`font-serif text-[#2D262B] ${
-                            isLead ? "text-3xl sm:text-4xl" : "text-2xl sm:text-3xl"
-                          }`}
+                          className={`font-serif text-[#2D262B] ${isLead ? "text-3xl sm:text-4xl" : "text-2xl sm:text-3xl"
+                            }`}
                         >
                           {item.title}
                         </h3>

@@ -7,9 +7,9 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
 
 export const metadata: Metadata = {
-  title: "Board Examinations",
+  title: "Examinations",
   description:
-    "Formal Bharatanatyam examination preparation at Brundavana Kalanikethana for Karnataka State Board (KSEEB) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune.",
+    "Formal Bharatanatyam examination preparation at Brundavana Kalanikethana for Karnataka State Board (KSGHU) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune.",
 };
 
 export default function ExaminationsPage() {

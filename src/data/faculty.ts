@@ -33,7 +33,7 @@ export const facultyData: FacultyMember[] = [
     name: "Tejaswini P",
     role: "Bharatanatyam Artist & Performing Faculty",
     qualifications:
-      "KSEEB Junior & Senior Bharatanatyam; Distinction in Praveshika Poorna (Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune)",
+      "KSGHU Junior & Senior Bharatanatyam; Distinction in Praveshika Poorna (Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune)",
     shortBio:
       "Began Bharatanatyam at age five and trained under Vidushi Smt. Shreya Balaji, combining disciplined classical foundations with extensive temple and festival stage experience.",
     fullBio: [
@@ -125,7 +125,7 @@ export const facultyData: FacultyMember[] = [
     closingNote:
       "With a strong foundation in classical dance, extensive stage experience and a passion for artistic expression, Tejaswini continues to contribute to the field of Bharatanatyam while inspiring an appreciation for India’s rich cultural heritage.",
     photo: {
-      src: "/media/faculty/tejaswini-p.jpg",
+      src: "/media/faculty/tejaswini-p.jpeg",
       alt: "Portrait of Tejaswini P, Bharatanatyam Artist and Performing Faculty at Brundavana Kalanikethana, seated in classical maroon and chartreuse costume with mudra",
     },
   },

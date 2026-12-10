@@ -279,7 +279,7 @@ Include:
 
 - Established in 2016.
 - Three Bengaluru teaching centres.
-- KSEEB & Gandharva Board examination training.
+- KSGHU & Gandharva Board examination training.
 
 Use typography-led statistics with thin dividers and minimal decoration instead of conventional dashboard cards.
 
@@ -391,7 +391,7 @@ Use a visually structured section that reassures parents and communicates formal
 
 Present:
 
-- Karnataka State Board (KSEEB) examination training.
+- Karnataka State Board (KSGHU) examination training.
 - Akhil Bharatiya Gandharva Mahavidyalaya examination training.
 - Theory notes.
 - Mock assessments.

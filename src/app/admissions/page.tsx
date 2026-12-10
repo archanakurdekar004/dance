@@ -114,15 +114,17 @@ export default function AdmissionsPage() {
                   </div>
 
                   <div className="lg:col-span-3 flex flex-wrap lg:justify-end gap-4">
-                    <a
-                      href={branch.mapsQuery}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-[6px] border border-[#2D262B]/25 text-sm font-medium text-[#2D262B] hover:border-[#B52754] hover:text-[#B52754]"
-                    >
-                      <MapPin className="w-4 h-4" aria-hidden="true" />
-                      <span>Google Maps</span>
-                    </a>
+                    {branch.mapsQuery && (
+                      <a
+                        href={branch.mapsQuery}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-[6px] border border-[#2D262B]/25 text-sm font-medium text-[#2D262B] hover:border-[#B52754] hover:text-[#B52754]"
+                      >
+                        <MapPin className="w-4 h-4" aria-hidden="true" />
+                        <span>Google Maps</span>
+                      </a>
+                    )}
                     <a
                       href="#admission-enquiry-form"
                       className="inline-flex items-center min-h-[44px] text-sm font-medium text-[#B52754] underline underline-offset-4 hover:text-[#991D44]"

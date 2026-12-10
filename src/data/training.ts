@@ -25,7 +25,7 @@ export interface CurriculumConcept {
 export const trainingData = {
   teaserHeading: "A Progressive Path in Classical Dance.",
   teaserDescription:
-    "Three levels of training — Beginner, Intermediate and Advanced — with examination-oriented coaching for KSEEB and Gandharva Mahavidyalaya.",
+    "Three levels of training — Beginner, Intermediate and Advanced — with examination-oriented coaching for KSGHU and Gandharva Mahavidyalaya.",
   levels: [
     {
       number: "01",
@@ -89,7 +89,7 @@ export const trainingData = {
         "Stage readiness and concert presentation",
       ],
       image: {
-        src: "/media/performance/stage-ensemble-magenta.jpg",
+        src: "/media/performance/annual day 2.jpeg",
         alt: "Advanced BKN ensemble performing synchronized Bharatanatyam choreography on stage",
       },
       cutout: {
@@ -138,12 +138,12 @@ export const trainingData = {
   examinations: {
     teaserHeading: "Formal Examination Training",
     teaserLine:
-      "Structured coaching for Karnataka State Board (KSEEB) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune examinations.",
+      "Structured coaching for Karnataka State Board (KSGHU) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune examinations.",
     intro:
-      "Brundavana Kalanikethana prepares students for recognised state and national classical dance board examinations through disciplined practical coaching, structured theory notes and mock assessments.",
+      "Brundavana Kalanikethana prepares students for recognised state and national classical dance examinations through disciplined practical coaching, structured theory notes and mock assessments.",
     boards: [
       {
-        name: "Karnataka State Board (KSEEB)",
+        name: "Karnataka State Board (KSGHU)",
         detail:
           "Structured examination preparation across the Karnataka Secondary Education Examination Board classical dance syllabus, supporting steady academic progression from Junior through Vidwat levels.",
       },
@@ -178,7 +178,7 @@ export const trainingData = {
     images: [
       {
         src: "/media/exams/exam-students-outdoor.jpg",
-        alt: "Vidushi Shreya Balaji with BKN students in traditional practice sarees ahead of board examinations",
+        alt: "Vidushi Shreya Balaji with BKN students in traditional practice sarees ahead of examinations",
       },
       {
         src: "/media/exams/exam-group-corridor.jpg",

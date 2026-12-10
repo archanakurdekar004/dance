@@ -48,16 +48,24 @@ export function PreviousPerformancesTimeline({
     return null;
   }
 
-  const displayed = showAll ? previous : previous.slice(0, visibleCount);
-  const remaining = Math.max(0, previous.length - displayed.length);
-  const allVisible = displayed.length >= previous.length;
+  // On the homepage, display the 5 highlighted programmes first, then reveal the rest on "Explore More"
+  const orderedList = showAll
+    ? previous
+    : [
+        ...previous.filter((item) => item.featuredOnHome),
+        ...previous.filter((item) => !item.featuredOnHome),
+      ];
+
+  const displayed = showAll ? orderedList : orderedList.slice(0, visibleCount);
+  const remaining = Math.max(0, orderedList.length - displayed.length);
+  const allVisible = displayed.length >= orderedList.length;
   const distinctYears = Array.from(
-    new Set(previous.map((item) => item.date.slice(0, 4)))
+    new Set(orderedList.map((item) => item.date.slice(0, 4)))
   );
 
   function handleShowMore() {
     const prevCount = displayed.length;
-    const nextCount = Math.min(previous.length, prevCount + 5);
+    const nextCount = Math.min(orderedList.length, prevCount + 5);
     const added = nextCount - prevCount;
     setVisibleCount(nextCount);
     setLastRevealedIndex(prevCount);
@@ -281,7 +289,7 @@ export function PreviousPerformancesTimeline({
         </div>
 
         {/* Incremental Reveal Controls (Homepage only, hidden if <= 5) */}
-        {!showAll && previous.length > initialCount && (
+        {!showAll && orderedList.length > initialCount && (
           <div className="mt-12 md:pl-[calc(26%+2rem)] flex flex-wrap items-center gap-4">
             {!allVisible ? (
               <button

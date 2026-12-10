@@ -32,7 +32,7 @@ export function HomePageContent() {
           {/* SECTION 01 — FULL-BLEED DARK STAGE HERO WITH OVERLAID NAVBAR */}
           <section
             id="home-hero"
-            className="relative min-h-[100svh] flex items-center overflow-hidden bg-[#0C090B] text-white pt-28 pb-16 lg:pt-32 lg:pb-24"
+            className="relative min-h-[100svh] flex items-center overflow-hidden bg-[#0C090B] text-white pt-32 pb-16 lg:pt-36 lg:pb-24"
           >
             {/* Full-Screen Stage Photograph */}
             <Image
@@ -40,40 +40,35 @@ export function HomePageContent() {
               alt={siteConfig.hero.image.alt}
               fill
               priority
-              sizes="100vw"
+              quality={95}
+              sizes="(max-width: 768px) 220vw, 100vw"
               className="object-cover object-[76%_center] md:object-right"
             />
 
             {/* Editorial Dark Gradient Scrims for Legible Typography without obscuring dancer */}
             <div
-              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0C090B]/92 via-[#0C090B]/60 via-55% to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0C090B]/88 via-[#0C090B]/35 lg:via-[#0C090B]/60 via-55% to-transparent"
               aria-hidden="true"
             />
             <div
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0C090B]/85 via-transparent to-[#0C090B]/40 lg:from-[#0C090B]/55 lg:to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0C090B]/70 via-transparent to-[#0C090B]/25 lg:from-[#0C090B]/55 lg:to-transparent"
               aria-hidden="true"
             />
 
-            {/* Subtle Low-Opacity Lotus Signature in Negative Space */}
-            <div
-              className="pointer-events-none select-none hidden lg:block absolute -left-16 bottom-4 w-72 text-white/[0.06]"
-              aria-hidden="true"
-            >
-              <LotusOutline className="w-full h-auto" />
-            </div>
+
 
             <div className="bkn-container relative z-10 w-full">
               <div className="max-w-xl lg:max-w-2xl">
                 <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-[#FF9AB8] mb-5">
                   {siteConfig.hero.eyebrow}
                 </p>
-                <h1 className="bkn-hero-title font-serif text-white">
+                <h1 className="bkn-hero-title font-serif text-white text-3xl md:text-4xl lg:text-5xl">
                   {siteConfig.hero.headlineStart}{" "}
                   <em className="italic text-[#FF7CA5] font-normal">
                     {siteConfig.hero.headlineAccent1}
                   </em>
                   {siteConfig.hero.headlineMiddle}{" "}
-                  <em className="italic text-[#FF7CA5] font-normal">
+                  <em className="italic text-[#D6336C] font-normal">
                     {siteConfig.hero.headlineAccent2}
                   </em>
                 </h1>
@@ -104,17 +99,17 @@ export function HomePageContent() {
             className="bg-white border-t border-b border-[#2D262B]/12 py-8 lg:py-10"
           >
             <div className="bkn-container">
-              <dl className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#2D262B]/12">
+              <dl
+                className={`grid grid-cols-1 ${
+                  siteConfig.highlights.length === 2
+                    ? "md:grid-cols-2"
+                    : "md:grid-cols-3"
+                } divide-y md:divide-y-0 md:divide-x divide-[#2D262B]/12`}
+              >
                 {siteConfig.highlights.map((item, idx) => (
                   <div
-                    key={item.label}
-                    className={`py-4 md:py-0 ${
-                      idx === 0
-                        ? "md:pr-8"
-                        : idx === 1
-                          ? "md:px-8"
-                          : "md:pl-8"
-                    }`}
+                    key={`${item.label}-${idx}`}
+                    className="py-5 md:py-0 md:px-10 first:pt-0 first:md:pl-0 last:pb-0 last:md:pr-0"
                   >
                     <dt className="text-[11px] uppercase tracking-[0.14em] text-[#B52754] font-medium">
                       {item.label}
@@ -126,6 +121,53 @@ export function HomePageContent() {
                   </div>
                 ))}
               </dl>
+            </div>
+          </section>
+
+          {/* OVERVIEW / AT A GLANCE — 2+1 ON MOBILE, SINGLE ROW ON LAPTOP */}
+          <section
+            aria-label="Institution at a glance"
+            className="bg-[#FFF2F5]/65 border-b border-[#2D262B]/10 py-8 lg:py-10"
+          >
+            <div className="bkn-container">
+              <div className="max-w-md md:max-w-3xl mx-auto">
+                <p className="text-[11px] uppercase tracking-[0.16em] text-[#B52754] font-medium mb-3 md:text-center">
+                  Overview
+                </p>
+                <div className="border-t border-[#FFAA64]/80">
+                  <dl className="grid grid-cols-2 md:grid-cols-3">
+                    {siteConfig.atAGlance.map((stat, idx) => {
+                      const labelColor =
+                        idx === 0
+                          ? "text-[#2D262B]"
+                          : idx === 1
+                            ? "text-[#B52754]"
+                            : "text-[#8A4A16]";
+                      const cellBorder =
+                        idx === 0
+                          ? "border-r border-[#2D262B]/12"
+                          : idx === 1
+                            ? "md:border-r md:border-[#2D262B]/12"
+                            : "col-span-2 border-t border-[#2D262B]/12 md:col-span-1 md:border-t-0";
+                      return (
+                        <div
+                          key={stat.label}
+                          className={`py-4 md:py-5 px-4 text-center flex flex-col items-center justify-center ${cellBorder}`}
+                        >
+                          <dd className="font-serif text-3xl sm:text-4xl text-[#2D262B] font-normal leading-none">
+                            {stat.value}
+                          </dd>
+                          <dt
+                            className={`mt-1.5 text-[11px] uppercase tracking-[0.16em] font-semibold ${labelColor}`}
+                          >
+                            {stat.label}
+                          </dt>
+                        </div>
+                      );
+                    })}
+                  </dl>
+                </div>
+              </div>
             </div>
           </section>
 
@@ -145,7 +187,7 @@ export function HomePageContent() {
             <div className="bkn-container relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <Reveal className="lg:col-span-5 lg:order-2">
-                  <p className="bkn-label mb-3">Our Roots &amp; Philosophy</p>
+                  <p className="bkn-label mb-3">OUR ROOTS AND PHILOSOPHY</p>
                   <h2
                     id="roots-heading"
                     className="bkn-section-title font-serif text-[#2D262B]"
@@ -216,9 +258,7 @@ export function HomePageContent() {
                   <p className="mt-2 text-sm uppercase tracking-[0.1em] text-[#746770]">
                     {founderData.teaserHeadingLine}
                   </p>
-                  <p className="mt-5 font-serif italic text-2xl sm:text-[26px] text-[#2D262B] leading-snug">
-                    {founderData.teaserShortLine}
-                  </p>
+
 
                   <ul className="mt-7 divide-y divide-[#2D262B]/10 border-t border-b border-[#2D262B]/10">
                     {founderData.teaserHighlights.map((highlight) => (

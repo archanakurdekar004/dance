@@ -199,8 +199,8 @@ export function AdmissionForm() {
             <option value="1–2 years of Bharatanatyam">
               1–2 years of Bharatanatyam
             </option>
-            <option value="3+ years / KSEEB Junior or Gandharva Praveshika">
-              3+ years / KSEEB Junior or Gandharva Praveshika
+            <option value="3+ years / KSGHU Junior or Gandharva Praveshika">
+              3+ years / KSGHU Junior or Gandharva Praveshika
             </option>
             <option value="Senior / Returning practitioner">
               Senior / Returning practitioner

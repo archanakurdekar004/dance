@@ -3,11 +3,11 @@ export interface BranchInfo {
   name: string;
   city: string;
   isMainBranch: boolean;
-  address: string | null;
-  pinCode: string | null;
-  classTimings: string | null;
-  contactPerson: string | null;
-  mapsQuery: string;
+  address?: string | null;
+  pinCode?: string | null;
+  classTimings?: string | null;
+  contactPerson?: string | null;
+  mapsQuery?: string | null;
 }
 
 export const branchesData: BranchInfo[] = [
@@ -33,8 +33,7 @@ export const branchesData: BranchInfo[] = [
     pinCode: null,
     classTimings: null,
     contactPerson: null,
-    mapsQuery:
-      "https://www.google.com/maps/search/?api=1&query=Basaveshwaranagar+Bengaluru",
+    mapsQuery: null,
   },
   {
     id: "vidyaranyapura",
@@ -45,8 +44,7 @@ export const branchesData: BranchInfo[] = [
     pinCode: null,
     classTimings: null,
     contactPerson: null,
-    mapsQuery:
-      "https://www.google.com/maps/search/?api=1&query=Vidyaranyapura+Bengaluru",
+    mapsQuery: null,
   },
 ];
 

@@ -43,9 +43,8 @@ export default function CoursesPage() {
                   className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center pb-16 border-b border-[#2D262B]/10 last:border-b-0 last:pb-0"
                 >
                   <div
-                    className={`lg:col-span-6 ${
-                      reversed ? "lg:order-2" : "lg:order-1"
-                    }`}
+                    className={`lg:col-span-6 ${reversed ? "lg:order-2" : "lg:order-1"
+                      }`}
                   >
                     <div className="flex items-baseline gap-4 mb-3">
                       <span className="font-serif text-4xl text-[#B52754]">
@@ -90,9 +89,8 @@ export default function CoursesPage() {
                   </div>
 
                   <div
-                    className={`lg:col-span-6 ${
-                      reversed ? "lg:order-1" : "lg:order-2"
-                    }`}
+                    className={`lg:col-span-6 ${reversed ? "lg:order-1" : "lg:order-2"
+                      }`}
                   >
                     <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5]">
                       <Image
@@ -156,7 +154,7 @@ export default function CoursesPage() {
                 Enquire for Admissions
               </ButtonLink>
               <Link href="/training/examinations" className="bkn-link-arrow">
-                <span>Explore Board Examinations</span>
+                <span>Explore Examinations</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>

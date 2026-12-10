@@ -40,7 +40,7 @@ All institutional content is separated cleanly into `src/data/` so updates do no
 |---|---|
 | `src/data/site.ts` | Institution name, tagline, hero text, highlights, About BKN copy, official email/phones, WhatsApp confirmation (`whatsappNumber`) and social links. |
 | `src/data/founder.ts` | Vidushi Smt. Shreya Balaji biography, Gurus, qualifications, awards, media features and selected personal performances. |
-| `src/data/training.ts` | Beginner / Intermediate / Advanced course outcomes, 5 curriculum pillars (Nritta, Nritya, Natya, Abhinaya, Tala), KSEEB & Gandharva Board examination details. |
+| `src/data/training.ts` | Beginner / Intermediate / Advanced course outcomes, 5 curriculum pillars (Nritta, Nritya, Natya, Abhinaya, Tala), KSGHU & Gandharva Board examination details. |
 | `src/data/performances.ts` | Student upcoming & previous performance entries (`date` in ISO 8601: `"2026"`, `"2026-11"`, or `"2026-11-14"`), annual showcases, notable platforms and brand collaborations. Upcoming vs. Previous rolls over automatically in IST (`Asia/Kolkata`). |
 | `src/data/branches.ts` | Bengaluru teaching centres (Thyagarajanagar Main Branch, Basaveshwaranagar, Vidyaranyapura) and admission steps. |
 | `src/data/gallery.ts` | Curated gallery photos and rehearsal/collaboration videos with category tags and homepage teaser selection. |

@@ -15,13 +15,12 @@ export const founderData = {
   role: "Founder and Artistic Director",
   teaserHeadingLine:
     "Bharatanatyam Exponent | Teacher | Choreographer | Artistic Director",
-  teaserShortLine:
-    "Rooted in tradition. Inspired by devotion. Driven by the pursuit of artistic excellence.",
+
   teaserHighlights: [
-    "Began Bharatanatyam at the age of six.",
     "Rangapravesha at Gayana Samaja, Bengaluru, 2015.",
-    "Excelled in pre Vidwat and Post-Vidwat examination with appreciation .",
+    "Excelled in Pre-Vidwat and Post-Vidwat examination , securing distinctions and ranks. Holds a Master’s degree (M.A.) in Bharatanatyam.",
     "Selected as a B-Grade Artist of Doordarshan, 2024.",
+    "Recognised for her choreographic expertise, Shreya has choreographed performances for prestigious institutions including RV College of Engineering (RVCE), Christ University, and several reputed schools and colleges."
   ],
   teaserCtaLabel: "Discover Her Journey",
   portraits: {

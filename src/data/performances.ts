@@ -25,6 +25,8 @@ export interface PerformanceItem {
   galleryCategory?: string;
   directionsUrl?: string;
   externalUrl?: string;
+  posterOnly?: boolean;
+  featuredOnHome?: boolean;
   isPlaceholder?: boolean;
 }
 
@@ -48,9 +50,18 @@ export const performancesIntro = {
     "Ragigudda Sri Prasanna Anjaneya Temple, Bengaluru",
     "Sri Rama Mandira, Bengaluru – Rama Navami celebrations",
     "Kalkunte Agrahara – Sri Ramanujacharya Thirunakshatra celebrations",
-    "Ranjangana, Sri Krishna Temple, Udupi, organised by Shiroor Matha",
     "Poornaprajna Vidyapeetha Samsthe, Bengaluru",
   ],
+  communityOutreach: {
+    eyebrow: "Community Outreach",
+    heading: "Spreading the Joy of Art",
+    description:
+      "Shreya Balaji shares the beauty of Bharatanatyam with the children of Belaku Shishu Kendra (orphanage home), nurturing creativity, confidence and love for the art form through dance.",
+    image: {
+      src: "/media/performance/Belaku Shishu Kendra.jpeg",
+      alt: "Vidushi Shreya Balaji with the children of Belaku Shishu Kendra during Bharatanatyam outreach sessions",
+    },
+  },
   collaborationsHeading: "Artistic Collaborations with Brands",
   collaborationsIntro:
     "Beyond conventional performance platforms, BKN actively explores creative collaborations that bring classical dance into dialogue with contemporary artistic expressions.",
@@ -58,11 +69,11 @@ export const performancesIntro = {
     "Through such associations, BKN continues to explore innovative ways of presenting classical dance while remaining rooted in its cultural identity.",
   collaborations: [
     {
-      name: "Ivalin Mabia",
+      name: "Ival In Mabia",
       description:
         "An artistic collaboration featuring the young dancers of BKN, celebrating the grace, vibrancy and expressive beauty of Bharatanatyam. A special collaborative presentation featuring the senior dancers further showcased the artistic maturity and versatility of its performers.",
       image: {
-        src: "/media/brand-collab/alta-palms-circle.jpg",
+        src: "/media/performance/ival.jpeg",
         alt: "BKN dancers displaying traditional red alta-adorned palms during a collaborative shoot",
       },
     },
@@ -80,7 +91,7 @@ export const performancesIntro = {
       description:
         "A creative promotional feature in which BKN presented a short advertisement showcasing Kalakar's dupatta collection.",
       image: {
-        src: "/media/brand-collab/angulam-steps-ensemble.jpg",
+        src: "/media/performance/Kalakar.jpeg",
         alt: "BKN senior dancers presenting expressive classical postures in traditional handloom attire",
       },
     },
@@ -93,6 +104,19 @@ export const performancesIntro = {
  * Entries with year-only ("2026") or year-month ("2026-12") dates are always treated as Previous.
  */
 export const performancesData: PerformanceItem[] = [
+  {
+    id: "2026-swanaadam-festival",
+    title: "Swanaadam — Festival of Arts",
+    date: "2026-12-20",
+    venue: "Dr Rajkumar Indoor Stadium",
+    location: "Mahalakshmi Layout, Bengaluru",
+    category: "Festivals & Cultural Events",
+    posterOnly: true,
+    image: {
+      src: "/media/upcoming/swanaadam.jpg",
+      alt: "Swanaadam Festival of Arts — An evening of Bharatanatyam presented by Brundavana Kalanikethana on Sunday, 20 December 2026 at Dr Rajkumar Indoor Stadium, Mahalakshmi Layout, Bengaluru",
+    },
+  },
   {
     id: "dev-sample-upcoming",
     title: "[Placeholder] Performance Title",
@@ -107,6 +131,37 @@ export const performancesData: PerformanceItem[] = [
       "https://www.google.com/maps/search/?api=1&query=Bengaluru",
     isPlaceholder: true,
   },
+  // 2026
+  {
+    id: "2026-tirumala-pallavotsava",
+    title: "Annual Srivari Pallavotsava",
+    date: "2026",
+    venue: "Annual Srivari Pallavotsava",
+    location: "Tirumala",
+    category: "Festivals & Cultural Events",
+    featuredOnHome: true,
+    featuredNote:
+      "Performed in the esteemed presence of Yaduveer Krishnadatta Chamaraja Wadiyar and Pramoda Devi Wadiyar – a memorable milestone in BKN’s journey.",
+    image: {
+      src: "/media/performance/Tirupati.jpeg",
+      alt: "BKN dancers performing at the Annual Srivari Pallavotsava in Tirumala",
+    },
+    galleryCategory: "Festivals & Cultural Events",
+  },
+  {
+    id: "2026-udupi-ranjangana",
+    title: "Ranjangana, Sri Krishna Temple",
+    date: "2026",
+    venue: "Organised by Shiroor Matha",
+    location: "Udupi",
+    category: "Temple Performances",
+    featuredOnHome: true,
+    image: {
+      src: "/media/performance/Udupi.jpeg",
+      alt: "BKN ensemble performing at Ranjangana, Sri Krishna Temple, Udupi organised by Shiroor Matha",
+    },
+    galleryCategory: "Temple Performances",
+  },
   {
     id: "2026-melukote-cheluvanarayana",
     title: "Sri Cheluvanarayana Swamy Temple",
@@ -115,8 +170,8 @@ export const performancesData: PerformanceItem[] = [
     location: "Melukote",
     category: "Temple Performances",
     image: {
-      src: "/media/performance/temple-pillars-ensemble.jpg",
-      alt: "BKN dancers seated on carved temple mandapa steps in royal blue and crimson Bharatanatyam costumes",
+      src: "/media/performance/Melkote.jpeg",
+      alt: "BKN dancers in classical Bharatanatyam formation at Sri Cheluvanarayana Swamy Temple, Melukote",
     },
     galleryCategory: "Temple Performances",
   },
@@ -127,8 +182,13 @@ export const performancesData: PerformanceItem[] = [
     venue: "Kannika Parameshwari Temple",
     location: "Bengaluru",
     category: "Temple Performances",
+    image: {
+      src: "/media/performance/Kanika parameshwari.jpeg",
+      alt: "Vidushi Shreya Balaji with BKN performers at Kannika Parameshwari Temple, Bengaluru",
+    },
     galleryCategory: "Temple Performances",
   },
+  // 2025
   {
     id: "2025-mantralaya-vaibhavotsava",
     title: "Sri Raghavendra Guru Vaibhavotsava",
@@ -136,9 +196,10 @@ export const performancesData: PerformanceItem[] = [
     venue: "Sri Raghavendra Guru Vaibhavotsava",
     location: "Mantralaya",
     category: "Festivals & Cultural Events",
+    featuredOnHome: true,
     image: {
-      src: "/media/performance/stage-ensemble-magenta.jpg",
-      alt: "BKN ensemble performing synchronised Bharatanatyam choreography on stage in magenta and teal costumes",
+      src: "/media/performance/Mantralayam.jpeg",
+      alt: "BKN students performing at Sri Raghavendra Guru Vaibhavotsava in Mantralaya",
     },
     galleryCategory: "Festivals & Cultural Events",
   },
@@ -149,35 +210,27 @@ export const performancesData: PerformanceItem[] = [
     venue: "International Inner Wheel Club event",
     location: "Mysuru",
     category: "Festivals & Cultural Events",
+    image: {
+      src: "/media/performance/inner wheel district.jpeg",
+      alt: "BKN dancers performing a Devi formation at the International Inner Wheel Club event in Mysuru",
+    },
     galleryCategory: "Festivals & Cultural Events",
   },
+  // 2024
   {
-    id: "2025-nupura-naada",
+    id: "2024-nupura-naada",
     title: "Nupura Naada Dance Festival",
-    date: "2025",
+    date: "2024",
     venue: "Organised by Sanjeevini Kala Samsthe",
     category: "Festivals & Cultural Events",
+    featuredOnHome: true,
     image: {
-      src: "/media/performance/multi-arm-formation.jpg",
-      alt: "BKN dancers performing a dramatic multi-arm Devi formation on stage",
+      src: "/media/performance/Nupura Naada.jpeg",
+      alt: "Vidushi Shreya Balaji with BKN dancers at Nupura Naada Dance Festival",
     },
     galleryCategory: "Festivals & Cultural Events",
   },
-  {
-    id: "2025-tirumala-pallavotsava",
-    title: "Annual Srivari Pallavotsava",
-    date: "2025",
-    venue: "Annual Srivari Pallavotsava",
-    location: "Tirumala",
-    category: "Festivals & Cultural Events",
-    featuredNote:
-      "Performed in the esteemed presence of Yaduveer Krishnadatta Chamaraja Wadiyar and Pramoda Devi Wadiyar, a memorable milestone in BKN's journey.",
-    image: {
-      src: "/media/performance/ensemble-orange-purple.jpg",
-      alt: "Vidushi Shreya Balaji with BKN senior performers in orange and purple Bharatanatyam costumes",
-    },
-    galleryCategory: "Festivals & Cultural Events",
-  },
+  // 2023
   {
     id: "2023-horanadu-annapoorneshwari",
     title: "Sri Kshetra Annapoorneshwari Temple",
@@ -185,9 +238,10 @@ export const performancesData: PerformanceItem[] = [
     venue: "Sri Kshetra Annapoorneshwari Temple",
     location: "Horanadu",
     category: "Temple Performances",
+    featuredOnHome: true,
     image: {
-      src: "/media/performance/outdoor-courtyard-group.jpg",
-      alt: "BKN dancers in traditional practice sarees performing a classical mudra formation in a temple courtyard",
+      src: "/media/performance/Hornnadu.jpeg",
+      alt: "BKN ensemble performing on stage at Sri Kshetra Annapoorneshwari Temple, Horanadu",
     },
     galleryCategory: "Temple Performances",
   },
@@ -197,6 +251,10 @@ export const performancesData: PerformanceItem[] = [
     date: "2023",
     venue: "Kukke Subramanya Temple",
     category: "Temple Performances",
+    image: {
+      src: "/media/performance/kukke.jpeg",
+      alt: "Vidushi Shreya Balaji with BKN dancers for Kukke Subramanya Temple presentation",
+    },
     galleryCategory: "Temple Performances",
   },
   {
@@ -207,8 +265,8 @@ export const performancesData: PerformanceItem[] = [
     location: "Bengaluru",
     category: "Temple Performances",
     image: {
-      src: "/media/performance/evening-temple-group.jpg",
-      alt: "Vidushi Shreya Balaji with BKN dancers following an evening temple presentation in Bengaluru",
+      src: "/media/performance/Maheshwari .jpeg",
+      alt: "BKN dancers performing in synchronised classical posture at Maheshwari Temple, Bengaluru",
     },
     galleryCategory: "Temple Performances",
   },

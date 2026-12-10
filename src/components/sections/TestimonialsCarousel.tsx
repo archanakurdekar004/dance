@@ -88,7 +88,7 @@ export function TestimonialsCarousel({
           {entries.map((item) => (
             <article
               key={item.id}
-              className="w-[300px] sm:w-[350px] lg:w-[380px] shrink-0 snap-start rounded-[8px] border border-[#2D262B]/12 bg-[#FFF2F5]/45 p-5 flex flex-col justify-between gap-4"
+              className="w-[300px] sm:w-[350px] lg:w-[380px] shrink-0 snap-start rounded-[8px] border border-[#2D262B]/12 bg-[#FFF2F5]/45 p-5 flex flex-col gap-4"
             >
               {/* Top: Compact Photo + Name */}
               <div className="flex items-center gap-4">

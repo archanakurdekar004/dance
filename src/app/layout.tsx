@@ -20,14 +20,14 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.brandName}`,
   },
   description:
-    "Brundavana Kalanikethana – Institute of Bharatanatyam, Bengaluru. Founded in 2016 by Vidushi Smt. Shreya Balaji. Structured classical Bharatanatyam training, KSEEB & Gandharva Board examination coaching across Thyagarajanagar, Basaveshwaranagar and Vidyaranyapura.",
+    "Brundavana Kalanikethana – Institute of Bharatanatyam, Bengaluru. Founded in 2016 by Vidushi Smt. Shreya Balaji. Structured classical Bharatanatyam training, KSGHU & Gandharva examination coaching across Thyagarajanagar, Basaveshwaranagar and Vidyaranyapura.",
   openGraph: {
     type: "website",
     locale: "en_IN",
     siteName: siteConfig.fullName,
     title: `${siteConfig.brandName} — Institute of Bharatanatyam, Bengaluru`,
     description:
-      "Classical Bharatanatyam training, board examination preparation and stage performances in Bengaluru since 2016.",
+      "Classical Bharatanatyam training, examination preparation and stage performances in Bengaluru since 2016.",
     images: [
       {
         url: "/media/hero-image.png",

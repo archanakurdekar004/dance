@@ -51,25 +51,44 @@ export default function PerformancesPage() {
                     {performancesIntro.annualShowcases.description}
                   </p>
                 </div>
-                <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 items-center">
+                {/* Three Images - 2 Top, 1 Bottom */}
+                <div className="lg:col-span-7 grid grid-cols-2 gap-5 items-center">
+
+                  {/* Top Left Image */}
                   <div className="overflow-hidden rounded-[8px] bg-white">
                     <Image
-                      src="/media/annual-day/annual-stage-green.jpg"
-                      alt="BKN students performing on Annual Day stage in emerald and gold costumes"
+                      src="/media/performance/annual day.jpeg"
+                      alt="BKN students performing on Annual Day stage"
                       width={900}
                       height={620}
                       className="w-full h-auto object-contain"
                     />
                   </div>
+
+                  {/* Top Right Image */}
                   <div className="overflow-hidden rounded-[8px] bg-white">
                     <Image
-                      src="/media/annual-day/annual-stage-row.jpg"
+                      src="/media/performance/annaul day 1.jpeg"
                       alt="BKN Annual Showcase group stage presentation"
                       width={900}
                       height={1100}
                       className="w-full h-auto object-contain"
                     />
                   </div>
+
+                  {/* Bottom Center Image */}
+                  <div className="col-span-2 flex justify-center">
+                    <div className="w-1/2 overflow-hidden rounded-[8px] bg-white">
+                      <Image
+                        src="/media/performance/annual day 2.jpeg"
+                        alt="BKN students performing during Annual Showcase"
+                        width={900}
+                        height={1100}
+                        className="w-full h-auto object-contain"
+                      />
+                    </div>
+                  </div>
+
                 </div>
               </div>
             </div>
@@ -108,6 +127,36 @@ export default function PerformancesPage() {
             </div>
           </section>
 
+          {/* Spreading the Joy of Art — Community Outreach */}
+          <section className="bg-[#FFF2F5] bkn-section border-b border-[#2D262B]/10">
+            <div className="bkn-container">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+                <div className="lg:col-span-6">
+                  <p className="bkn-label mb-3">
+                    {performancesIntro.communityOutreach.eyebrow}
+                  </p>
+                  <h2 className="bkn-section-title font-serif text-[#2D262B]">
+                    {performancesIntro.communityOutreach.heading}
+                  </h2>
+                  <p className="mt-5 text-[17px] text-[#574C54] leading-relaxed max-w-xl">
+                    {performancesIntro.communityOutreach.description}
+                  </p>
+                </div>
+                <div className="lg:col-span-6">
+                  <div className="overflow-hidden rounded-[8px] bg-white max-w-md mx-auto">
+                    <Image
+                      src={performancesIntro.communityOutreach.image.src}
+                      alt={performancesIntro.communityOutreach.image.alt}
+                      width={900}
+                      height={1200}
+                      className="w-full h-auto max-h-[460px] object-contain mx-auto"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
           {/* Artistic Collaborations with Brands */}
           <section className="bg-white bkn-section">
             <div className="bkn-container">
@@ -128,9 +177,8 @@ export default function PerformancesPage() {
                     className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-12 border-b border-[#2D262B]/10 last:border-b-0 last:pb-0"
                   >
                     <div
-                      className={`lg:col-span-6 ${
-                        idx % 2 === 1 ? "lg:order-2" : ""
-                      }`}
+                      className={`lg:col-span-6 ${idx % 2 === 1 ? "lg:order-2" : ""
+                        }`}
                     >
                       <h3 className="font-serif text-3xl sm:text-4xl text-[#2D262B]">
                         {collab.name}
@@ -140,9 +188,8 @@ export default function PerformancesPage() {
                       </p>
                     </div>
                     <div
-                      className={`lg:col-span-6 ${
-                        idx % 2 === 1 ? "lg:order-1" : ""
-                      }`}
+                      className={`lg:col-span-6 ${idx % 2 === 1 ? "lg:order-1" : ""
+                        }`}
                     >
                       <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5]">
                         <Image

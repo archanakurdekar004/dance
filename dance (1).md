@@ -19,7 +19,7 @@ This file is the single source of truth for every fact on the website. The desig
 - Established: 2016. The institution is now completing a decade.
 - Founder and Artistic Director: Vidushi Smt. Shreya Balaji
 - Art form: Bharatanatyam
-- Examination training: Karnataka State Board (KSEEB) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune
+- Examination training: Karnataka State Board (KSGHU) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune
 - Tagline: Celebrating Tradition. Creating Experiences. Building Artistic Legacies.
 
 ### Official contact (whole institution)
@@ -137,7 +137,7 @@ Vidushi Shreya Balaji has performed at several distinguished cultural festivals,
 
 **Homepage teaser**
 
-Three levels of training, Beginner, Intermediate and Advanced, with examination-oriented coaching for KSEEB and Gandharva Mahavidyalaya. One line per level, then a "Know more" link.
+Three levels of training, Beginner, Intermediate and Advanced, with examination-oriented coaching for KSGHU and Gandharva Mahavidyalaya. One line per level, then a "Know more" link.
 
 **Full page content**
 

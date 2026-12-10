@@ -34,9 +34,6 @@ export default function FounderPage() {
                 <p className="mt-3 text-sm uppercase tracking-[0.12em] text-[#746770]">
                   {founderData.teaserHeadingLine}
                 </p>
-                <p className="mt-6 font-serif italic text-2xl sm:text-3xl text-[#B52754] leading-snug max-w-2xl">
-                  {founderData.teaserShortLine}
-                </p>
                 <div className="mt-6 space-y-4 text-[17px] text-[#2D262B]/90 leading-relaxed max-w-2xl">
                   {founderData.introduction.map((p, i) => (
                     <p key={i}>{p}</p>

@@ -8,7 +8,7 @@ export const siteConfig = {
   founderTitle: "Founder and Artistic Director",
   artForm: "Bharatanatyam",
   examBoardsSummary:
-    "Karnataka State Board (KSEEB) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune",
+    "Karnataka State Board (KSGHU) and Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune",
   tagline:
     "Celebrating Tradition. Creating Experiences. Building Artistic Legacies.",
   hero: {
@@ -33,27 +33,37 @@ export const siteConfig = {
     },
   },
   highlights: [
+
     {
-      label: "Established",
-      value: "2016",
-      detail: "Completing a decade of classical training",
-    },
-    {
-      label: "Bengaluru Centres",
+      label: "Bengaluru Location",
       value: "Three Branches",
       detail: "Thyagarajanagar, Basaveshwaranagar & Vidyaranyapura",
     },
     {
       label: "Examinations",
-      value: "KSEEB & Gandharva",
-      detail: "Structured board examination preparation",
+      value: "KSGHU & Gandharva",
+      detail: "Comprehensive training tailored to meet the requirements of examination boards",
+    }
+  ],
+  atAGlance: [
+    {
+      value: "10+",
+      label: "Experience",
+    },
+    {
+      value: "200+",
+      label: "Shows",
+    },
+    {
+      value: "150+",
+      label: "Students",
     },
   ],
   about: {
     headingLine1: "Rooted in Tradition.",
     headingLine2: "Growing Through Art.",
     teaser:
-      "Shreya Balaji founded Brundavana Kalanikethana – Institute of Bharatanatyam, Bengaluru, in 2016, to preserve, propagate and share the richness of Bharatanatyam. Now completing a decade, the institution offers structured training, performance opportunities and examination-oriented coaching.",
+      "Smt Shreya Balaji founded Brundavana Kalanikethana – Institute of Bharatanatyam, Bengaluru, in 2016, to preserve, propagate and share the richness of Bharatanatyam. Now completing a decade, the institution offers structured training, performance opportunities and examination-oriented coaching.",
     fullParagraphs: [
       "Driven by a vision to preserve, propagate and share the richness of Bharatanatyam, Shreya founded Brundavana Kalanikethana – Institute of Bharatanatyam, Bengaluru, in 2016.",
       "Now completing a decade of its artistic journey, the institution stands as a reflection of her dedication to imparting the art form with authenticity, discipline and devotion. Through structured training, performance opportunities and examination-oriented coaching, she strives to nurture young dancers into confident, knowledgeable and committed practitioners of Bharatanatyam.",

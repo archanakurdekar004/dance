@@ -146,7 +146,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Tirupati.jpeg",
       alt: "BKN dancers performing at the Annual Srivari Pallavotsava in Tirumala",
     },
-    galleryCategory: "Festivals & Cultural Events",
+    galleryCategory: "performance",
   },
   {
     id: "2026-udupi-ranjangana",
@@ -160,7 +160,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Udupi.jpeg",
       alt: "BKN ensemble performing at Ranjangana, Sri Krishna Temple, Udupi organised by Shiroor Matha",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
   {
     id: "2026-melukote-cheluvanarayana",
@@ -173,7 +173,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Melkote.jpeg",
       alt: "BKN dancers in classical Bharatanatyam formation at Sri Cheluvanarayana Swamy Temple, Melukote",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
   {
     id: "2026-kannika-parameshwari",
@@ -186,7 +186,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Kanika parameshwari.jpeg",
       alt: "Vidushi Shreya Balaji with BKN performers at Kannika Parameshwari Temple, Bengaluru",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
   // 2025
   {
@@ -201,7 +201,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Mantralayam.jpeg",
       alt: "BKN students performing at Sri Raghavendra Guru Vaibhavotsava in Mantralaya",
     },
-    galleryCategory: "Festivals & Cultural Events",
+    galleryCategory: "performance",
   },
   {
     id: "2025-mysuru-inner-wheel",
@@ -214,7 +214,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/inner wheel district.jpeg",
       alt: "BKN dancers performing a Devi formation at the International Inner Wheel Club event in Mysuru",
     },
-    galleryCategory: "Festivals & Cultural Events",
+    galleryCategory: "performance",
   },
   // 2024
   {
@@ -228,7 +228,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Nupura Naada.jpeg",
       alt: "Vidushi Shreya Balaji with BKN dancers at Nupura Naada Dance Festival",
     },
-    galleryCategory: "Festivals & Cultural Events",
+    galleryCategory: "performance",
   },
   // 2023
   {
@@ -243,7 +243,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Hornnadu.jpeg",
       alt: "BKN ensemble performing on stage at Sri Kshetra Annapoorneshwari Temple, Horanadu",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
   {
     id: "2023-kukke-subramanya",
@@ -255,7 +255,7 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/kukke.jpeg",
       alt: "Vidushi Shreya Balaji with BKN dancers for Kukke Subramanya Temple presentation",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
   {
     id: "2023-maheshwari-temple",
@@ -268,6 +268,6 @@ export const performancesData: PerformanceItem[] = [
       src: "/media/performance/Maheshwari .jpeg",
       alt: "BKN dancers performing in synchronised classical posture at Maheshwari Temple, Bengaluru",
     },
-    galleryCategory: "Temple Performances",
+    galleryCategory: "performance",
   },
 ];

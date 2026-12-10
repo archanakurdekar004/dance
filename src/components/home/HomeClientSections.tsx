@@ -23,8 +23,13 @@ import {
 import { UpcomingPerformancesSection } from "@/components/performances/UpcomingPerformancesSection";
 import { PreviousPerformancesTimeline } from "@/components/performances/PreviousPerformancesTimeline";
 import { GallerySection } from "@/components/gallery/GallerySection";
+import { GalleryMediaItem } from "@/data/gallery";
 
-export function HomePageContent() {
+export function HomePageContent({
+  slidingMedia = [],
+}: {
+  slidingMedia?: GalleryMediaItem[];
+}) {
   return (
     <SiteShell>
       {(previewSample) => (
@@ -377,9 +382,9 @@ export function HomePageContent() {
             previewSample={previewSample}
           />
 
-          {/* SECTION 11 — GALLERY TEASER (6-8 curated photos, no filters) */}
+          {/* SECTION 11 — GALLERY TEASER (Sliding folder, constant-height horizontal carousel) */}
           <div className="border-t border-[#2D262B]/10">
-            <GallerySection isHomeTeaser />
+            <GallerySection items={slidingMedia} isHomeTeaser />
           </div>
 
           {/* SECTION 12 & 13 — BRANCHES & ADMISSIONS TEASER (#FFF2F5) */}

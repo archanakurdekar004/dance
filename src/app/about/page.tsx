@@ -5,10 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
-import {
-  LotusOutline,
-  TempleGopuram,
-} from "@/components/illustrations/BknIllustrations";
+import { TempleGopuram } from "@/components/illustrations/BknIllustrations";
 
 export const metadata: Metadata = {
   title: "About BKN",
@@ -22,24 +19,32 @@ export default function AboutPage() {
       <article>
         {/* Page Header */}
         <section className="relative overflow-hidden bg-white pt-14 pb-16 lg:pt-24 lg:pb-24 border-b border-[#2D262B]/10">
-          <div
-            className="pointer-events-none select-none hidden md:block absolute -right-12 top-6 w-72 text-[#FF5E8E]/18"
-            aria-hidden="true"
-          >
-            <LotusOutline className="w-full h-auto" />
-          </div>
-
           <div className="bkn-container relative z-10">
-            <p className="bkn-label mb-4">About the Institution · Est. 2016</p>
-            <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
-              {siteConfig.about.headingLine1}{" "}
-              <em className="italic font-normal text-[#B52754]">
-                {siteConfig.about.headingLine2}
-              </em>
-            </h1>
-            <p className="mt-6 text-lg text-[#574C54] max-w-2xl leading-relaxed">
-              {siteConfig.fullName} — {siteConfig.milestoneNote}.
-            </p>
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+              <div className="md:col-span-8">
+                <p className="bkn-label mb-4">About the Institution · Est. 2016</p>
+                <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
+                  {siteConfig.about.headingLine1}{" "}
+                  <em className="italic font-normal text-[#B52754]">
+                    {siteConfig.about.headingLine2}
+                  </em>
+                </h1>
+                <p className="mt-6 text-lg text-[#574C54] max-w-2xl leading-relaxed">
+                  {siteConfig.fullName} — {siteConfig.milestoneNote}.
+                </p>
+              </div>
+
+              <div className="md:col-span-4 flex justify-center md:justify-end">
+                <Image
+                  src="/media/nataraja.png"
+                  alt="Traditional bronze Nataraja sculpture"
+                  width={540}
+                  height={760}
+                  priority
+                  className="w-48 sm:w-56 lg:w-64 h-auto object-contain"
+                />
+              </div>
+            </div>
           </div>
         </section>
 
@@ -71,35 +76,25 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <div className="lg:col-span-6 space-y-8">
-                <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+              <div className="lg:col-span-6 flex flex-col gap-5 items-center lg:items-end">
+                {/* Top Image */}
+                <div className="w-full max-w-md h-[250px] overflow-hidden rounded-[8px] bg-[#FFF2F5]">
                   <Image
                     src={siteConfig.about.image.src}
                     alt={siteConfig.about.image.alt}
-                    width={1200}
-                    height={800}
-                    className="w-full h-auto object-contain"
+                    width={800}
+                    height={550}
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
-                  <div className="sm:col-span-8 overflow-hidden rounded-[8px] bg-[#FFF2F5]">
-                    <Image
-                      src={siteConfig.about.secondaryImage.src}
-                      alt={siteConfig.about.secondaryImage.alt}
-                      width={960}
-                      height={640}
-                      className="w-full h-auto object-contain"
-                    />
-                  </div>
-                  <div className="sm:col-span-4 flex justify-center">
-                    <Image
-                      src="/assets/cutouts/mridangam.jpg"
-                      alt="Traditional South Indian wooden mridangam drum"
-                      width={260}
-                      height={260}
-                      className="w-44 h-auto mix-blend-multiply"
-                    />
-                  </div>
+                <div className="w-full max-w-md overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+                  <Image
+                    src={siteConfig.about.secondaryImage.src}
+                    alt={siteConfig.about.secondaryImage.alt}
+                    width={800}
+                    height={550}
+                    className="w-full h-auto max-h-[250px] object-contain"
+                  />
                 </div>
               </div>
             </div>
@@ -132,17 +127,17 @@ export default function AboutPage() {
               </div>
               <div className="lg:col-span-5 flex items-center justify-center gap-6">
                 <Image
-                  src="/assets/cutouts/violin.jpg"
+                  src="/media/instruments.png"
                   alt="Traditional Carnatic violin and bow"
-                  width={260}
-                  height={260}
-                  className="w-48 sm:w-56 h-auto mix-blend-multiply"
+                  width={500}
+                  height={500}
+                  className="w-80 sm:w-80 h-auto mix-blend-multiply"
                 />
               </div>
             </div>
           </div>
         </section>
       </article>
-    </SiteShell>
+    </SiteShell >
   );
 }

@@ -9,10 +9,7 @@ export interface TrainingLevel {
     src: string;
     alt: string;
   };
-  cutout: {
-    src: string;
-    alt: string;
-  };
+
 }
 
 export interface CurriculumConcept {
@@ -42,13 +39,10 @@ export const trainingData = {
         "Beginner Shlokas and Hasta Mudras",
       ],
       image: {
-        src: "/media/classes/classroom-araimandi.jpg",
+        src: "/media/classes/beginner student.jpeg",
         alt: "Beginner Bharatanatyam students learning foundational Araimandi posture in studio",
       },
-      cutout: {
-        src: "/assets/cutouts/salangai.jpg",
-        alt: "Traditional brass Bharatanatyam salangai ankle bells",
-      },
+
     },
     {
       number: "02",
@@ -68,10 +62,7 @@ export const trainingData = {
         src: "/media/exams/exam-group-corridor.jpg",
         alt: "Intermediate students dressed in classical practice sarees for examination preparation",
       },
-      cutout: {
-        src: "/assets/cutouts/mridangam.jpg",
-        alt: "Traditional Carnatic wooden mridangam percussion drum",
-      },
+
     },
     {
       number: "03",
@@ -92,10 +83,7 @@ export const trainingData = {
         src: "/media/performance/annual day 2.jpeg",
         alt: "Advanced BKN ensemble performing synchronized Bharatanatyam choreography on stage",
       },
-      cutout: {
-        src: "/assets/cutouts/nattuvangam.jpg",
-        alt: "Brass Bharatanatyam nattuvangam cymbals with red woven cords",
-      },
+
     },
   ] satisfies TrainingLevel[],
   curriculumConcepts: [

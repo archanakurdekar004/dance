@@ -18,7 +18,7 @@ export default function CoursesPage() {
     <SiteShell>
       <article>
         {/* Header */}
-        <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+        <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b-2 border-[#2D262B]/30">
           <div className="bkn-container">
             <p className="bkn-label mb-4">Training · Structured Progression</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
@@ -40,7 +40,7 @@ export default function CoursesPage() {
                 <div
                   key={level.id}
                   id={level.id}
-                  className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center pb-16 border-b border-[#2D262B]/10 last:border-b-0 last:pb-0"
+                  className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center pb-16 border-b-2 border-[#2D262B]/20 last:border-b-0 last:pb-0"
                 >
                   <div
                     className={`lg:col-span-6 ${reversed ? "lg:order-2" : "lg:order-1"
@@ -77,15 +77,7 @@ export default function CoursesPage() {
                       ))}
                     </ul>
 
-                    <div className="mt-6 flex items-center gap-4">
-                      <Image
-                        src={level.cutout.src}
-                        alt={level.cutout.alt}
-                        width={160}
-                        height={160}
-                        className="w-24 h-auto mix-blend-multiply"
-                      />
-                    </div>
+
                   </div>
 
                   <div
@@ -128,12 +120,9 @@ export default function CoursesPage() {
                   key={concept.id}
                   className="py-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center"
                 >
-                  <div className="md:col-span-2 flex justify-start md:justify-center">
-                    <GeometricDancer
-                      variant={concept.id}
-                      className="w-20 h-20 text-[#2D262B]"
-                    />
-                  </div>
+                  {/* <div className="md:col-span-2 flex justify-start md:justify-center">
+
+                  </div> */}
                   <div className="md:col-span-4">
                     <h3 className="font-serif text-3xl text-[#2D262B]">
                       {concept.title}

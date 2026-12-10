@@ -71,7 +71,7 @@ export const siteConfig = {
       "At Brundavana Kalanikethana, performance is an integral part of a dancer's learning journey. The institution believes that every student deserves the opportunity to experience the stage, develop confidence and discover their individuality as a performer.",
     ],
     image: {
-      src: "/media/classes/classroom-araimandi.jpg",
+      src: "/media/classes/circle.jpeg",
       alt: "Brundavana Kalanikethana students practising foundational Bharatanatyam posture in a sunlit Bengaluru dance studio",
     },
     secondaryImage: {

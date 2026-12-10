@@ -100,11 +100,10 @@ export function HomePageContent() {
           >
             <div className="bkn-container">
               <dl
-                className={`grid grid-cols-1 ${
-                  siteConfig.highlights.length === 2
+                className={`grid grid-cols-1 ${siteConfig.highlights.length === 2
                     ? "md:grid-cols-2"
                     : "md:grid-cols-3"
-                } divide-y md:divide-y-0 md:divide-x divide-[#2D262B]/12`}
+                  } divide-y md:divide-y-0 md:divide-x divide-[#2D262B]/12`}
               >
                 {siteConfig.highlights.map((item, idx) => (
                   <div
@@ -309,12 +308,7 @@ export function HomePageContent() {
                     {trainingData.teaserDescription}
                   </p>
 
-                  <div className="mt-8 flex items-center gap-6">
-                    <GeometricDancer
-                      variant="natyarambha"
-                      className="w-36 h-auto text-[#2D262B]"
-                    />
-                  </div>
+
 
                   <div className="mt-6">
                     <Link href="/training/courses" className="bkn-link-arrow">

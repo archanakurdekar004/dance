@@ -157,8 +157,9 @@ export default function FounderPage() {
                   ))}
                 </ul>
               </div>
-              <div className="lg:col-span-6 grid grid-cols-2 gap-5 items-center">
-                <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+              <div className="lg:col-span-6 grid grid-cols-1 gap-5 items-start">
+                {/* First Image */}
+                <div className="w-full max-w-[300px] mx-auto overflow-hidden rounded-[8px] bg-[#FFF2F5]">
                   <Image
                     src={founderData.portraits.lotusSeated.src}
                     alt={founderData.portraits.lotusSeated.alt}
@@ -167,7 +168,9 @@ export default function FounderPage() {
                     className="w-full h-auto object-contain"
                   />
                 </div>
-                <div className="overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+
+                {/* Second Image */}
+                <div className="w-full max-w-[300px] mx-auto overflow-hidden rounded-[8px] bg-[#FFF2F5]">
                   <Image
                     src={founderData.portraits.abhinayaMonochrome.src}
                     alt={founderData.portraits.abhinayaMonochrome.alt}

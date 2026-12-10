@@ -25,7 +25,7 @@ export const founderData = {
   teaserCtaLabel: "Discover Her Journey",
   portraits: {
     primary: {
-      src: "/media/founder/shreya-lotus-portrait.jpg",
+      src: "/media/founder/pose.jpeg",
       alt: "Portrait of Vidushi Smt. Shreya Balaji holding a fresh pink lotus in traditional Bharatanatyam costume and temple jewellery",
     },
     fullPose: {
@@ -33,11 +33,11 @@ export const founderData = {
       alt: "Vidushi Smt. Shreya Balaji performing a classical Bharatanatyam posture in gold and maroon costume with salangai",
     },
     lotusSeated: {
-      src: "/media/founder/shreya-seated-lotus.jpg",
+      src: "/media/founder/Performance 1.jpeg",
       alt: "Vidushi Smt. Shreya Balaji seated gracefully with a pink lotus blossom in classical Bharatanatyam attire",
     },
     abhinayaMonochrome: {
-      src: "/media/founder/shreya-abhinaya-bw.jpg",
+      src: "/media/founder/performance 2.jpg",
       alt: "Expressive monochrome close-up of Vidushi Smt. Shreya Balaji demonstrating classical Bharatanatyam eye and hand mudras",
     },
     awardMentorship: {
@@ -56,8 +56,9 @@ export const founderData = {
   learningAndExcellence: [
     "Distinction in both Junior and Senior Bharatanatyam examinations conducted by the Karnataka Secondary Education Board.",
     "Completed the Praveshika Poorna examination conducted by Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune.",
-    "Excelled in pre vidwat and Post-Vidwat examination with appreciation.",
+    "Excelled in both Pre-Vidwat and Post-Vidwat examinations, securing distinctions and ranks.Holds a Master’s degree (M.A.) in Bharatanatyam",
     "Rangapravesha held at the prestigious Gayana Samaja, Bengaluru, in 2015, receiving appreciation from eminent personalities and stalwarts of the performing arts fraternity.",
+    "Recognised for her choreographic expertise, Shreya has choreographed performances for prestigious institutions including RV College of Engineering (RVCE), Christ University, and several reputed schools and colleges."
   ],
   performancesAndRecognition: [
     "Shreya has participated in numerous prestigious cultural platforms and has been featured across various television networks, including Udaya TV, Suvarna TV, Chinnara Loka and Putani Power, among others.",

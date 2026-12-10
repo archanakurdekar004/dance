@@ -5,13 +5,19 @@ import { GalleryMediaItem } from "@/data/gallery";
 const IMAGE_EXTS = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
 const VIDEO_EXTS = new Set([".mp4", ".webm", ".mov"]);
 
+const EXCLUDED_GALLERY_FOLDERS = new Set([
+  "sliding",
+  "faculty",
+  "founder",
+  "testimonials",
+]);
+
 const PREFERRED_FOLDER_ORDER = [
   "performance",
   "annual-day",
   "brand-collab",
   "classes",
   "exams",
-
   "upcoming",
 ];
 
@@ -59,7 +65,11 @@ export function getGalleryMedia(): {
 
   const dirs = fs
     .readdirSync(mediaRoot, { withFileTypes: true })
-    .filter((d) => d.isDirectory() && d.name.toLowerCase() !== "sliding")
+    .filter(
+      (d) =>
+        d.isDirectory() &&
+        !EXCLUDED_GALLERY_FOLDERS.has(d.name.toLowerCase())
+    )
     .map((d) => d.name)
     .sort((a, b) => {
       const ia = PREFERRED_FOLDER_ORDER.indexOf(a);

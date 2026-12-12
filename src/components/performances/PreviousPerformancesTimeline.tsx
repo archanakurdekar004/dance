@@ -53,9 +53,9 @@ export function PreviousPerformancesTimeline({
   const orderedList = showAll
     ? previous
     : [
-        ...previous.filter((item) => item.featuredOnHome),
-        ...previous.filter((item) => !item.featuredOnHome),
-      ];
+      ...previous.filter((item) => item.featuredOnHome),
+      ...previous.filter((item) => !item.featuredOnHome),
+    ];
 
   const displayed = showAll ? orderedList : orderedList.slice(0, visibleCount);
   const remaining = Math.max(0, orderedList.length - displayed.length);
@@ -103,13 +103,13 @@ export function PreviousPerformancesTimeline({
         }}
         aria-hidden="true"
       >
-        <Image
+        {/* <Image
           src={backgroundConfig.sections.previousPerformancesGopuram.src}
           alt=""
           width={520}
           height={520}
           className="w-full h-auto object-contain"
-        />
+        /> */}
       </div>
 
       <div className="bkn-container relative z-10">
@@ -184,17 +184,16 @@ export function PreviousPerformancesTimeline({
                     entryRefs.current[idx] = el;
                   }}
                   tabIndex={-1}
-                  className={`relative pl-10 md:pl-0 focus:outline-none ${
-                    isNewlyRevealed ? "bkn-stagger-item" : ""
-                  }`}
+                  className={`relative pl-10 md:pl-0 focus:outline-none ${isNewlyRevealed ? "bkn-stagger-item" : ""
+                    }`}
                   style={
                     isNewlyRevealed
                       ? {
-                          animationDelay: `${Math.min(
-                            400,
-                            (idx - (lastRevealedIndex ?? 0)) * 90
-                          )}ms`,
-                        }
+                        animationDelay: `${Math.min(
+                          400,
+                          (idx - (lastRevealedIndex ?? 0)) * 90
+                        )}ms`,
+                      }
                       : undefined
                   }
                 >

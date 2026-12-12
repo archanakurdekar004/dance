@@ -20,7 +20,7 @@ export function SiteFooter({ previewSample = false }: SiteFooterProps) {
     <footer className="relative z-10 overflow-hidden bg-white/75 md:bg-white border-t border-[#2D262B]/12 pt-16 pb-12 lg:pt-24 lg:pb-14">
       {/* Subtle Architectural Temple Gopuram Background */}
       <div
-        className="pointer-events-none select-none hidden md:block absolute right-2 bottom-0 w-64 lg:w-72"
+        className="pointer-events-none select-none hidden md:block absolute left-o bottom-0 w-64 lg:w-72"
         style={{ opacity: backgroundConfig.sections.footerGopuram.opacity }}
         aria-hidden="true"
       >

@@ -39,13 +39,13 @@ export default function CoursesPage() {
             style={{ opacity: backgroundConfig.sections.coursesPillar.opacity }}
             aria-hidden="true"
           >
-            <Image
+            {/* <Image
               src={backgroundConfig.sections.coursesPillar.src}
               alt=""
               width={520}
               height={520}
               className="w-full h-auto object-contain"
-            />
+            /> */}
           </div>
 
           <div className="bkn-container relative z-10 space-y-20 lg:space-y-28">

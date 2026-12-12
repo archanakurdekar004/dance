@@ -174,7 +174,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54] ">Performance at the International Aryabhatta Award</p>
+                  <p className="text-sm leading-relaxed text-[#574C54] ">A cherished moment with the legendary cine artist, Smt. Bharathi Vishnuvardhan, at the prestigious Aryabhatta Awards Ceremony.</p>
                 </div>
 
                 {/* Second Image */}
@@ -186,7 +186,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54]" >Performance at the Mangalavadya book release ceremony at Gandhi Bhavan</p>
+                  <p className="text-sm leading-relaxed text-[#574C54]" >A memorable moment with the Hon’ble former and present Chief Ministers of Karnataka at the Mangalavadya book release ceremony.</p>
                 </div>
               </div>
             </div>

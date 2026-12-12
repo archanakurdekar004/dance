@@ -6,10 +6,10 @@ import { branchesData } from "@/data/branches";
 import { siteConfig } from "@/data/site";
 
 const ADMISSIONS_RECIPIENT_EMAIL = "shreyabalaji01@gmail.com";
-const FORMSUBMIT_ALIAS = "9f2f45a3a5eb1a90026259b02aa70e02";
-const FORM_ENDPOINT =
-  process.env.NEXT_PUBLIC_ADMISSIONS_FORM_ENDPOINT ||
-  `https://formsubmit.co/ajax/${FORMSUBMIT_ALIAS}`;
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY =
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY?.trim() ||
+  "3852a5d0-979d-4c42-be9f-a556e1eceac4";
 
 interface FormErrors {
   studentName?: string;
@@ -91,23 +91,32 @@ export function AdmissionForm() {
       subjectText
     )}&body=${encodeURIComponent(bodyText)}`;
 
+    if (!WEB3FORMS_ACCESS_KEY) {
+      setSubmitSuccess(false);
+      setSubmitError(
+        "Web3Forms access key is not configured yet. Add your key in AdmissionForm.tsx (or NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY), or use the direct email option below."
+      );
+      setPreparedMailto(fallbackMailto);
+      return;
+    }
+
     setIsSubmitting(true);
     setSubmitSuccess(false);
     setSubmitError(null);
     setPreparedMailto(null);
 
     try {
-      const response = await fetch(FORM_ENDPOINT, {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
-          _subject: subjectText,
-          _template: "table",
-          _captcha: "false",
-          _honey: honeypot,
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: subjectText,
+          from_name: "Brundavana Kalanikethana Admissions",
+          ...(honeypot.trim() ? { botcheck: true } : {}),
           "Student Name": trimmedName,
           Age: `${trimmedAge} years`,
           "Preferred Branch": `${chosenBranch}, Bengaluru`,
@@ -168,7 +177,7 @@ export function AdmissionForm() {
       <form onSubmit={handleSubmit} noValidate className="space-y-6">
         <input
           type="text"
-          name="_honey"
+          name="botcheck"
           value={honeypot}
           onChange={(e) => setHoneypot(e.target.value)}
           tabIndex={-1}

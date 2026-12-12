@@ -7,7 +7,7 @@ export const backgroundConfig = {
    * Fixed translucent portrait behind all scrolling sections on mobile (< 768px).
    */
   mobileBackdrop: {
-    src: "/media/founder/transparency.jpeg",
+    src: "/media/founder/transparency.png",
     opacity: 0.5,
   },
 

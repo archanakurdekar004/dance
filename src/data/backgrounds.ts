@@ -8,7 +8,7 @@ export const backgroundConfig = {
    */
   mobileBackdrop: {
     src: "/media/founder/transparency.png",
-    opacity: 0.5,
+    opacity: 0.2,
   },
 
   /**
@@ -16,8 +16,8 @@ export const backgroundConfig = {
    */
   pages: {
     about: {
-      src: "/media/Natarajaaaa.jpeg",
-      opacity: 0.32,
+      src: "/media/lotus bg.jpeg",
+      opacity: 0.6,
     },
     founder: {
       src: "/media/founder/transparency 2.jpeg",

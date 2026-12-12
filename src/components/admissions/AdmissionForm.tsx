@@ -1,9 +1,15 @@
 "use client";
 
 import React, { useState } from "react";
-import { Mail, Phone, AlertCircle, CheckCircle2 } from "lucide-react";
+import { Mail, Phone, AlertCircle, CheckCircle2, Loader2 } from "lucide-react";
 import { branchesData } from "@/data/branches";
 import { siteConfig } from "@/data/site";
+
+const ADMISSIONS_RECIPIENT_EMAIL = "shreyabalaji01@gmail.com";
+const FORMSUBMIT_ALIAS = "9f2f45a3a5eb1a90026259b02aa70e02";
+const FORM_ENDPOINT =
+  process.env.NEXT_PUBLIC_ADMISSIONS_FORM_ENDPOINT ||
+  `https://formsubmit.co/ajax/${FORMSUBMIT_ALIAS}`;
 
 interface FormErrors {
   studentName?: string;
@@ -19,7 +25,11 @@ export function AdmissionForm() {
   const [branch, setBranch] = useState(branchesData[0].id);
   const [experience, setExperience] = useState("Beginner (No prior training)");
   const [contactNumber, setContactNumber] = useState("");
+  const [honeypot, setHoneypot] = useState("");
   const [errors, setErrors] = useState<FormErrors>({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitSuccess, setSubmitSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [preparedMailto, setPreparedMailto] = useState<string | null>(null);
 
   function validate(): FormErrors {
@@ -45,35 +55,103 @@ export function AdmissionForm() {
     return next;
   }
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (isSubmitting) return;
+
     const nextErrors = validate();
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) {
+      setSubmitSuccess(false);
+      setSubmitError(null);
       setPreparedMailto(null);
       return;
     }
 
+    const trimmedName = studentName.trim();
+    const trimmedAge = age.trim();
+    const trimmedPhone = contactNumber.trim();
     const chosenBranch =
       branchesData.find((b) => b.id === branch)?.name || branch;
-    const subject = encodeURIComponent(
-      `BKN Admission Enquiry — ${studentName.trim()} (${chosenBranch})`
-    );
-    const body = encodeURIComponent(
-      [
-        `Namaskara Vidushi Shreya Balaji / Brundavana Kalanikethana Team,`,
-        ``,
-        `I would like to enquire about Bharatanatyam admissions with the following details:`,
-        `- Student Name: ${studentName.trim()}`,
-        `- Age: ${age.trim()} years`,
-        `- Preferred Branch: ${chosenBranch}, Bengaluru`,
-        `- Prior Dance Experience: ${experience}`,
-        `- Parent / Guardian Contact Number: ${contactNumber.trim()}`,
-        ``,
-        `Kindly share batch timings and introductory trial class details.`,
-      ].join("\n")
-    );
-    setPreparedMailto(`mailto:${siteConfig.contact.email}?subject=${subject}&body=${body}`);
+    const subjectText = `BKN Admission Enquiry — ${trimmedName} (${chosenBranch})`;
+    const bodyText = [
+      `Namaskara Vidushi Shreya Balaji / Brundavana Kalanikethana Team,`,
+      ``,
+      `I would like to enquire about Bharatanatyam admissions with the following details:`,
+      `- Student Name: ${trimmedName}`,
+      `- Age: ${trimmedAge} years`,
+      `- Preferred Branch: ${chosenBranch}, Bengaluru`,
+      `- Prior Dance Experience: ${experience}`,
+      `- Parent / Guardian Contact Number: ${trimmedPhone}`,
+      ``,
+      `Kindly share batch timings and introductory trial class details.`,
+    ].join("\n");
+
+    const fallbackMailto = `mailto:${ADMISSIONS_RECIPIENT_EMAIL}?subject=${encodeURIComponent(
+      subjectText
+    )}&body=${encodeURIComponent(bodyText)}`;
+
+    setIsSubmitting(true);
+    setSubmitSuccess(false);
+    setSubmitError(null);
+    setPreparedMailto(null);
+
+    try {
+      const response = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          _subject: subjectText,
+          _template: "table",
+          _captcha: "false",
+          _honey: honeypot,
+          "Student Name": trimmedName,
+          Age: `${trimmedAge} years`,
+          "Preferred Branch": `${chosenBranch}, Bengaluru`,
+          "Prior Dance Experience": experience,
+          "Parent / Guardian Contact Number": trimmedPhone,
+        }),
+      });
+
+      const payload = (await response.json().catch(() => null)) as {
+        success?: boolean | string;
+        message?: string;
+      } | null;
+
+      const isDelivered =
+        response.ok &&
+        payload !== null &&
+        (payload.success === true || payload.success === "true");
+
+      if (!isDelivered) {
+        const serverMsg =
+          payload?.message && typeof payload.message === "string"
+            ? payload.message
+            : "The email relay could not complete the request.";
+        setSubmitError(
+          `Could not send enquiry automatically (${serverMsg}). Please use the direct email or phone option below.`
+        );
+        setPreparedMailto(fallbackMailto);
+        return;
+      }
+
+      setSubmitSuccess(true);
+      setStudentName("");
+      setAge("");
+      setExperience("Beginner (No prior training)");
+      setContactNumber("");
+      setHoneypot("");
+    } catch {
+      setSubmitError(
+        "Unable to reach the email delivery service right now. Please use the direct email button or call our numbers below."
+      );
+      setPreparedMailto(fallbackMailto);
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -83,11 +161,21 @@ export function AdmissionForm() {
         Admission Enquiry Form
       </h2>
       <p className="text-[15px] text-[#574C54] mb-8">
-        Complete the details below to prepare your enquiry for direct dispatch to
-        Brundavana Kalanikethana&apos;s official admissions desk.
+        Complete the details below to submit your enquiry directly to
+        Brundavana Kalanikethana&apos;s admissions desk.
       </p>
 
       <form onSubmit={handleSubmit} noValidate className="space-y-6">
+        <input
+          type="text"
+          name="_honey"
+          value={honeypot}
+          onChange={(e) => setHoneypot(e.target.value)}
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          className="hidden"
+        />
         <div>
           <label
             htmlFor="student-name"
@@ -244,33 +332,59 @@ export function AdmissionForm() {
 
         <button
           type="submit"
-          className="w-full sm:w-auto min-h-[44px] px-7 py-3 rounded-[6px] bg-[#B52754] text-white text-[15px] font-medium hover:bg-[#991D44] transition-colors"
+          disabled={isSubmitting}
+          className="inline-flex items-center justify-center gap-2 w-full sm:w-auto min-h-[44px] px-7 py-3 rounded-[6px] bg-[#B52754] text-white text-[15px] font-medium hover:bg-[#991D44] disabled:opacity-65 disabled:cursor-not-allowed transition-colors"
         >
-          Prepare Admission Enquiry
+          {isSubmitting && (
+            <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
+          )}
+          <span>
+            {isSubmitting ? "Sending Enquiry..." : "Submit Admission Enquiry"}
+          </span>
         </button>
       </form>
 
-      {/* Honest Direct Dispatch State (No fake backend submission simulation) */}
-      {preparedMailto && (
+      {submitSuccess && (
         <div
           role="status"
-          className="mt-8 p-5 rounded-[8px] bg-[#FFF2F5] border border-[#B52754]/30"
+          className="mt-8 p-5 rounded-[8px] bg-[#F2FBF5] border border-[#1E6F43]/30"
         >
           <div className="flex items-start gap-3">
             <CheckCircle2
+              className="w-5 h-5 text-[#1E6F43] shrink-0 mt-0.5"
+              aria-hidden="true"
+            />
+            <div>
+              <h3 className="font-serif text-xl text-[#2D262B]">
+                Admission Enquiry Sent
+              </h3>
+              <p className="mt-1.5 text-sm text-[#574C54]">
+                Thank you. Your enquiry has been sent to{" "}
+                <strong>{ADMISSIONS_RECIPIENT_EMAIL}</strong>. Our admissions
+                team will contact you shortly with batch timings and trial class
+                details.
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Honest Error & Direct Fallback State (No fake backend submission simulation) */}
+      {submitError && preparedMailto && (
+        <div
+          role="alert"
+          className="mt-8 p-5 rounded-[8px] bg-[#FFF2F5] border border-[#B52754]/30"
+        >
+          <div className="flex items-start gap-3">
+            <AlertCircle
               className="w-5 h-5 text-[#B52754] shrink-0 mt-0.5"
               aria-hidden="true"
             />
             <div>
               <h3 className="font-serif text-xl text-[#2D262B]">
-                Your enquiry details are ready to send
+                Direct Dispatch Fallback Ready
               </h3>
-              <p className="mt-1.5 text-sm text-[#574C54]">
-                Automated server form delivery is not connected on this static
-                site. Please send your pre-filled enquiry email directly to{" "}
-                <strong>{siteConfig.contact.email}</strong> or call our official
-                numbers below.
-              </p>
+              <p className="mt-1.5 text-sm text-[#574C54]">{submitError}</p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <a
                   href={preparedMailto}

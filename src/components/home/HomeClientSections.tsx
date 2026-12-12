@@ -182,19 +182,7 @@ export function HomePageContent({
             className="relative overflow-hidden bg-white/70 md:bg-white bkn-section"
           >
             {/* Subtle Nataraja & Lotus Vine in background */}
-            <div
-              className="pointer-events-none select-none hidden lg:block absolute right-6 bottom-0 w-72 xl:w-80"
-              style={{ opacity: backgroundConfig.sections.rootsGopuram.opacity }}
-              aria-hidden="true"
-            >
-              <Image
-                src={backgroundConfig.sections.rootsGopuram.src}
-                alt=""
-                width={500}
-                height={620}
-                className="w-full h-auto object-contain mix-blend-multiply"
-              />
-            </div>
+
             <div
               className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-24"
               style={{ opacity: backgroundConfig.sections.rootsLotusVine.opacity }}
@@ -254,7 +242,7 @@ export function HomePageContent({
           {/* SECTION 04 — MEET THE FOUNDER (Teaser) */}
           <section
             aria-labelledby="founder-heading"
-            className="relative overflow-hidden bg-white/70 md:bg-white bkn-section border-t border-[#2D262B]/10"
+            className="relative overflow-hidden bg-white/50 md:bg-white bkn-section border-t border-[#2D262B]/10"
           >
             {/* Subtle Blooming Lotus Corner Accent */}
             <div
@@ -337,7 +325,7 @@ export function HomePageContent({
           >
             {/* Temple Gopuram Background (visible on mobile and desktop) */}
             <div
-              className="pointer-events-none select-none absolute right-0 bottom-0 w-56 sm:w-72 lg:w-80"
+              className="pointer-events-none select-none absolute left-0 bottom-0 w-56 sm:w-72 lg:w-80"
               style={{ opacity: backgroundConfig.sections.coursesPillar.opacity }}
               aria-hidden="true"
             >

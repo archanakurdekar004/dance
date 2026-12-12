@@ -52,7 +52,7 @@ export default function AboutPage() {
         {/* Institutional Story & Asymmetric Studio Imagery */}
         <section className="relative overflow-hidden bg-white/70 md:bg-white bkn-section">
           <div
-            className="pointer-events-none select-none hidden lg:block absolute left-4 bottom-8 w-72"
+            className="pointer-events-none select-none hidden lg:block absolute left-4 bottom-4 w-96 xl:w-[460px]"
             style={{ opacity: backgroundConfig.pages.about.opacity }}
             aria-hidden="true"
           >

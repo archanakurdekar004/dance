@@ -36,7 +36,7 @@ function MobileTranslucentBackdrop() {
         sizes="100vw"
         className={
           isAbout
-            ? "object-contain object-center px-4 mix-blend-multiply"
+            ? "object-contain object-center scale-110 mix-blend-multiply"
             : "object-cover object-center"
         }
         style={{ opacity }}

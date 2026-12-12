@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { admissionsData, branchesData } from "@/data/branches";
+import { backgroundConfig } from "@/data/backgrounds";
 import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { AdmissionForm } from "@/components/admissions/AdmissionForm";
@@ -18,8 +19,23 @@ export default function AdmissionsPage() {
     <SiteShell>
       <article>
         {/* Header */}
-        <section className="bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
-          <div className="bkn-container">
+        <section className="relative overflow-hidden bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+          <div
+            className="pointer-events-none select-none hidden xl:block absolute right-0 bottom-6 w-72 xl:w-80"
+            style={{
+              opacity: 1,
+            }}
+            aria-hidden="true"
+          >
+            <Image
+              src="/media/instruments.png"
+              alt=""
+              width={520}
+              height={520}
+              className="w-full h-auto object-contain"
+            />
+          </div>
+          <div className="bkn-container relative z-10">
             <p className="bkn-label mb-4">Bengaluru Centres &amp; Enrolment</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
               {admissionsData.headingLine1}{" "}
@@ -35,7 +51,7 @@ export default function AdmissionsPage() {
 
         {/* Three Bengaluru Teaching Centres */}
         <section className="bg-white/70 md:bg-white bkn-section border-b border-[#2D262B]/10">
-          <div className="bkn-container">
+          <div className="bkn-container relative z-10">
             <div className="max-w-2xl mb-12">
               <p className="bkn-label mb-3">Teaching Centres</p>
               <h2 className="bkn-section-title font-serif text-[#2D262B]">
@@ -143,7 +159,7 @@ export default function AdmissionsPage() {
           id="admission-enquiry-form"
           className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section"
         >
-          <div className="bkn-container">
+          <div className="bkn-container relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-5">
                 <p className="bkn-label mb-3">Admission Process</p>
@@ -199,19 +215,7 @@ export default function AdmissionsPage() {
                   ))}
                 </div>
 
-                <div className="mt-10 flex items-center gap-6">
-                  <GeometricDancer
-                    variant="araimandi"
-                    className="w-28 h-auto text-[#2D262B]"
-                  />
-                  <Image
-                    src="/assets/cutouts/salangai.jpg"
-                    alt="Traditional brass salangai ankle bells"
-                    width={140}
-                    height={140}
-                    className="w-28 h-auto mix-blend-multiply"
-                  />
-                </div>
+
               </div>
 
               <div className="lg:col-span-7">

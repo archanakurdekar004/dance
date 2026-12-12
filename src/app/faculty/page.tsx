@@ -25,12 +25,7 @@ export default function FacultyPage() {
           <article>
             {/* Page Header */}
             <section className="relative overflow-hidden bg-[#FFF2F5]/75 md:bg-[#FFF2F5] pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
-              <div
-                className="pointer-events-none select-none hidden md:block absolute -right-10 top-6 w-64 text-[#B52754]/15"
-                aria-hidden="true"
-              >
-                <LotusOutline className="w-full h-auto" />
-              </div>
+
 
               <div className="bkn-container relative z-10">
                 <p className="bkn-label mb-4">

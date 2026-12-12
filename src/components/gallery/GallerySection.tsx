@@ -113,7 +113,7 @@ export function GallerySection({
       aria-labelledby={isHomeTeaser ? "gallery-home-heading" : undefined}
       className="relative overflow-hidden bg-white/70 md:bg-white bkn-section"
     >
-      {/* Subtle Left & Right Botanical Lotus Vines */}
+      {/* Subtle Left & Right Botanical Lotus Vines
       <div
         className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-20"
         style={{ opacity: backgroundConfig.sections.galleryVineLeft.opacity }}
@@ -139,7 +139,7 @@ export function GallerySection({
           sizes="96px"
           className="object-cover object-right"
         />
-      </div>
+      </div> */}
 
       <div className="bkn-container relative z-10">
         {isHomeTeaser && (
@@ -202,8 +202,8 @@ export function GallerySection({
                   aria-selected={isSelected}
                   onClick={() => setActiveCategory(cat)}
                   className={`min-h-[44px] px-4 py-2 rounded-[6px] text-sm font-medium transition-colors ${isSelected
-                      ? "bg-[#B52754] text-white"
-                      : "border border-[#2D262B]/18 text-[#2D262B] hover:border-[#B52754] hover:text-[#B52754] hover:bg-[#FFF2F5]"
+                    ? "bg-[#B52754] text-white"
+                    : "border border-[#2D262B]/18 text-[#2D262B] hover:border-[#B52754] hover:text-[#B52754] hover:bg-[#FFF2F5]"
                     }`}
                 >
                   {cat}

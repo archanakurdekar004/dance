@@ -506,29 +506,21 @@ export function HomePageContent({
                 </div>
 
                 {/* Decorative Composition: Geometric Dancer + Lotus + Salangai Cutout */}
-                {/* <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
-                  <div className="relative w-full max-w-sm flex items-center justify-center py-6">
-                    <LotusOutline
-                      className="absolute inset-0 w-full h-auto text-[#FF5E8E]/20"
-                    />
-                    <GeometricDancer
-                      variant="araimandi"
-                      className="relative z-10 w-56 sm:w-64 h-auto text-[#2D262B]"
-                    />
-                  </div>
+                <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
+
                   <div
                     className="mt-2 flex items-center gap-4"
                     aria-hidden="true"
                   >
                     <Image
-                      src="/assets/cutouts/salangai.jpg"
+                      src="/media/dancingGirl.png"
                       alt=""
-                      width={120}
-                      height={120}
-                      className="w-24 h-auto mix-blend-multiply"
+                      width={300}
+                      height={300}
+                      className="w-200 h-auto mix-blend-multiply"
                     />
                   </div>
-                </div> */}
+                </div>
               </div>
             </div>
           </section>

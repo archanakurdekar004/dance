@@ -7,6 +7,7 @@ import { ArrowRight, ChevronDown, ChevronUp } from "lucide-react";
 import { performancesData, PerformanceItem } from "@/data/performances";
 import { formatPerformanceDate, splitPerformances } from "@/lib/performances";
 import { LotusBudMark } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 interface PreviousPerformancesTimelineProps {
   /** On homepage: initialCount=5 with "Explore More Performances" incremental reveal */
@@ -92,9 +93,26 @@ export function PreviousPerformancesTimeline({
     <section
       id="previous-performances"
       aria-labelledby="previous-performances-heading"
-      className="bg-white bkn-section"
+      className="relative overflow-hidden bg-white/70 md:bg-white bkn-section"
     >
-      <div className="bkn-container">
+      {/* Subtle Temple Mandapa Gopuram Backdrop */}
+      <div
+        className="pointer-events-none select-none hidden xl:block absolute right-0 bottom-6 w-72 xl:w-80"
+        style={{
+          opacity: backgroundConfig.sections.previousPerformancesGopuram.opacity,
+        }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.previousPerformancesGopuram.src}
+          alt=""
+          width={520}
+          height={520}
+          className="w-full h-auto object-contain"
+        />
+      </div>
+
+      <div className="bkn-container relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 lg:mb-14">
           <div className="max-w-2xl">
             <p className="bkn-label mb-3">Performance Archive</p>

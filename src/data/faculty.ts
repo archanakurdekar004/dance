@@ -33,7 +33,7 @@ export const facultyData: FacultyMember[] = [
     name: "Tejaswini P",
     role: "Bharatanatyam Artist & Performing Faculty",
     qualifications:
-      "KSGHU Junior & Senior Bharatanatyam; Distinction in Praveshika Poorna (Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune)",
+      "KSEEB Junior & Senior Bharatanatyam; Distinction in Praveshika Poorna (Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Pune)",
     shortBio:
       "Began Bharatanatyam at age five and trained under Vidushi Smt. Shreya Balaji, combining disciplined classical foundations with extensive temple and festival stage experience.",
     fullBio: [

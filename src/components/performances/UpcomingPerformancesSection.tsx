@@ -45,7 +45,7 @@ export function UpcomingPerformancesSection({
     <section
       id="upcoming-performances"
       aria-labelledby="upcoming-performances-heading"
-      className="relative overflow-hidden bg-[#FFF2F5] bkn-section"
+      className="relative overflow-hidden bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section"
     >
       {/* Decorative Temple Jewellery Cutout or Lotus at Edge (never touches dates or text) */}
       <div

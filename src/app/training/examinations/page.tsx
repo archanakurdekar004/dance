@@ -19,7 +19,7 @@ export default function ExaminationsPage() {
     <SiteShell>
       <article>
         {/* Header */}
-        <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
           <div className="bkn-container">
             <p className="bkn-label mb-4">Academic Progression</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
@@ -33,7 +33,7 @@ export default function ExaminationsPage() {
         </section>
 
         {/* Two Recognised Boards */}
-        <section className="bg-[#FFF2F5] bkn-section">
+        <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
               <div className="lg:col-span-5">
@@ -59,7 +59,7 @@ export default function ExaminationsPage() {
         </section>
 
         {/* Preparation Pillars & Exam Photos */}
-        <section className="bg-white bkn-section">
+        <section className="bg-white/70 md:bg-white bkn-section">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-6">

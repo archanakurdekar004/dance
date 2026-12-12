@@ -8,6 +8,7 @@ import { facultyData, sampleFacultyData } from "@/data/faculty";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
 import { LotusOutline } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export default function FacultyPage() {
   return (
@@ -21,9 +22,9 @@ export default function FacultyPage() {
               : [];
 
         return (
-          <article className="bg-white">
+          <article>
             {/* Page Header */}
-            <section className="relative overflow-hidden bg-[#FFF2F5] pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+            <section className="relative overflow-hidden bg-[#FFF2F5]/75 md:bg-[#FFF2F5] pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
               <div
                 className="pointer-events-none select-none hidden md:block absolute -right-10 top-6 w-64 text-[#B52754]/15"
                 aria-hidden="true"
@@ -51,8 +52,24 @@ export default function FacultyPage() {
             </section>
 
             {/* Faculty Profiles */}
-            <section className="bkn-section">
-              <div className="bkn-container">
+            <section className="relative overflow-hidden bg-white/70 md:bg-white bkn-section">
+              <div
+                className="pointer-events-none select-none absolute right-0 bottom-0 w-56 sm:w-72 lg:w-80"
+                style={{
+                  opacity: backgroundConfig.sections.facultyHeritage.opacity,
+                }}
+                aria-hidden="true"
+              >
+                <Image
+                  src={backgroundConfig.sections.facultyHeritage.src}
+                  alt=""
+                  width={520}
+                  height={520}
+                  className="w-full h-auto object-contain scale-x-[-1]"
+                />
+              </div>
+
+              <div className="bkn-container relative z-10">
                 {entries.length === 0 ? (
                   <div className="py-12 border-t border-b border-[#2D262B]/12 max-w-2xl">
                     <p className="font-serif text-2xl text-[#2D262B]">

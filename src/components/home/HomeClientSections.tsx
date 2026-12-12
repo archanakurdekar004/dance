@@ -24,6 +24,7 @@ import { UpcomingPerformancesSection } from "@/components/performances/UpcomingP
 import { PreviousPerformancesTimeline } from "@/components/performances/PreviousPerformancesTimeline";
 import { GallerySection } from "@/components/gallery/GallerySection";
 import { GalleryMediaItem } from "@/data/gallery";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export function HomePageContent({
   slidingMedia = [],
@@ -37,7 +38,7 @@ export function HomePageContent({
           {/* SECTION 01 — FULL-BLEED DARK STAGE HERO WITH OVERLAID NAVBAR */}
           <section
             id="home-hero"
-            className="relative min-h-[100svh] flex items-center overflow-hidden bg-[#0C090B] text-white pt-32 pb-16 lg:pt-36 lg:pb-24"
+            className="relative z-10 min-h-[100svh] flex items-center overflow-hidden bg-[#0C090B] text-white pt-32 pb-16 lg:pt-36 lg:pb-24"
           >
             {/* Full-Screen Stage Photograph */}
             <Image
@@ -101,7 +102,7 @@ export function HomePageContent({
           {/* SECTION 02 — INSTITUTIONAL HIGHLIGHTS STRIP */}
           <section
             aria-label="Institutional highlights"
-            className="bg-white border-t border-b border-[#2D262B]/12 py-8 lg:py-10"
+            className="bg-white/70 md:bg-white border-t border-b border-[#2D262B]/12 py-8 lg:py-10"
           >
             <div className="bkn-container">
               <dl
@@ -131,7 +132,7 @@ export function HomePageContent({
           {/* OVERVIEW / AT A GLANCE — 2+1 ON MOBILE, SINGLE ROW ON LAPTOP */}
           <section
             aria-label="Institution at a glance"
-            className="bg-[#FFF2F5]/65 border-b border-[#2D262B]/10 py-8 lg:py-10"
+            className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5]/65 border-b border-[#2D262B]/10 py-8 lg:py-10"
           >
             <div className="bkn-container">
               <div className="max-w-md md:max-w-3xl mx-auto">
@@ -178,15 +179,36 @@ export function HomePageContent({
           {/* SECTION 03 — OUR ROOTS AND PHILOSOPHY (Teaser) */}
           <section
             aria-labelledby="roots-heading"
-            className="relative overflow-hidden bg-white bkn-section"
+            className="relative overflow-hidden bg-white/70 md:bg-white bkn-section"
           >
-            {/* Delicate Temple Gopuram extending into whitespace */}
+            {/* Subtle Nataraja & Lotus Vine in background */}
             <div
-              className="pointer-events-none select-none hidden lg:block absolute -left-16 top-16 w-64 text-[#2D262B]/[0.06]"
+              className="pointer-events-none select-none hidden lg:block absolute right-6 bottom-0 w-72 xl:w-80"
+              style={{ opacity: backgroundConfig.sections.rootsGopuram.opacity }}
               aria-hidden="true"
             >
-              <TempleGopuram className="w-full h-auto" />
+              <Image
+                src={backgroundConfig.sections.rootsGopuram.src}
+                alt=""
+                width={500}
+                height={620}
+                className="w-full h-auto object-contain mix-blend-multiply"
+              />
             </div>
+            <div
+              className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-24"
+              style={{ opacity: backgroundConfig.sections.rootsLotusVine.opacity }}
+              aria-hidden="true"
+            >
+              <Image
+                src={backgroundConfig.sections.rootsLotusVine.src}
+                alt=""
+                fill
+                sizes="96px"
+                className="object-cover object-left"
+              />
+            </div>
+
 
             <div className="bkn-container relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -232,9 +254,24 @@ export function HomePageContent({
           {/* SECTION 04 — MEET THE FOUNDER (Teaser) */}
           <section
             aria-labelledby="founder-heading"
-            className="bg-white bkn-section border-t border-[#2D262B]/10"
+            className="relative overflow-hidden bg-white/70 md:bg-white bkn-section border-t border-[#2D262B]/10"
           >
-            <div className="bkn-container">
+            {/* Subtle Blooming Lotus Corner Accent */}
+            <div
+              className="pointer-events-none select-none hidden lg:block absolute left-0 bottom-0 w-72 xl:w-80"
+              style={{ opacity: backgroundConfig.sections.founderLotus.opacity }}
+              aria-hidden="true"
+            >
+              <Image
+                src={backgroundConfig.sections.founderLotus.src}
+                alt=""
+                width={520}
+                height={520}
+                className="w-full h-auto object-contain"
+              />
+            </div>
+
+            <div className="bkn-container relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
                 {/* Portrait */}
                 <Reveal className="lg:col-span-5">
@@ -296,9 +333,24 @@ export function HomePageContent({
           {/* SECTION 05 & 07 — COURSES & EXAMINATIONS (Teaser) */}
           <section
             aria-labelledby="courses-heading"
-            className="bg-white bkn-section border-t border-[#2D262B]/10"
+            className="relative overflow-hidden bg-white/70 md:bg-white bkn-section border-t border-[#2D262B]/10"
           >
-            <div className="bkn-container">
+            {/* Temple Gopuram Background (visible on mobile and desktop) */}
+            <div
+              className="pointer-events-none select-none absolute right-0 bottom-0 w-56 sm:w-72 lg:w-80"
+              style={{ opacity: backgroundConfig.sections.coursesPillar.opacity }}
+              aria-hidden="true"
+            >
+              <Image
+                src={backgroundConfig.sections.coursesPillar.src}
+                alt=""
+                width={520}
+                height={520}
+                className="w-full h-auto object-contain"
+              />
+            </div>
+
+            <div className="bkn-container relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
                 {/* Left Column: Heading + Illustration */}
                 <div className="lg:col-span-4">
@@ -390,7 +442,7 @@ export function HomePageContent({
           {/* SECTION 12 & 13 — BRANCHES & ADMISSIONS TEASER (#FFF2F5) */}
           <section
             aria-labelledby="admissions-home-heading"
-            className="relative overflow-hidden bg-[#FFF2F5] bkn-section"
+            className="relative overflow-hidden bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section"
           >
             <div className="bkn-container relative z-10">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -466,7 +518,7 @@ export function HomePageContent({
                 </div>
 
                 {/* Decorative Composition: Geometric Dancer + Lotus + Salangai Cutout */}
-                <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
+                {/* <div className="lg:col-span-5 relative flex flex-col items-center justify-center">
                   <div className="relative w-full max-w-sm flex items-center justify-center py-6">
                     <LotusOutline
                       className="absolute inset-0 w-full h-auto text-[#FF5E8E]/20"
@@ -488,7 +540,7 @@ export function HomePageContent({
                       className="w-24 h-auto mix-blend-multiply"
                     />
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
           </section>

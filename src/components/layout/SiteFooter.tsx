@@ -5,7 +5,7 @@ import { siteConfig } from "@/data/site";
 import { branchesData } from "@/data/branches";
 import { facultyData } from "@/data/faculty";
 import { testimonialsData } from "@/data/testimonials";
-import { TempleGopuram } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 interface SiteFooterProps {
   previewSample?: boolean;
@@ -17,13 +17,20 @@ export function SiteFooter({ previewSample = false }: SiteFooterProps) {
   const previewSuffix = previewSample ? "?preview=sample" : "";
 
   return (
-    <footer className="relative overflow-hidden bg-white border-t border-[#2D262B]/12 pt-16 pb-12 lg:pt-24 lg:pb-14">
-      {/* Subtle Architectural Temple Outline */}
+    <footer className="relative z-10 overflow-hidden bg-white/75 md:bg-white border-t border-[#2D262B]/12 pt-16 pb-12 lg:pt-24 lg:pb-14">
+      {/* Subtle Architectural Temple Gopuram Background */}
       <div
-        className="pointer-events-none select-none hidden md:block absolute -right-10 -bottom-8 w-72 lg:w-80 text-[#2D262B]/[0.06]"
+        className="pointer-events-none select-none hidden md:block absolute right-2 bottom-0 w-64 lg:w-72"
+        style={{ opacity: backgroundConfig.sections.footerGopuram.opacity }}
         aria-hidden="true"
       >
-        <TempleGopuram className="w-full h-auto" />
+        <Image
+          src={backgroundConfig.sections.footerGopuram.src}
+          alt=""
+          width={420}
+          height={640}
+          className="w-full h-auto object-contain"
+        />
       </div>
 
       <div className="bkn-container relative z-10">

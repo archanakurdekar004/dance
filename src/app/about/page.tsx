@@ -5,10 +5,8 @@ import { ArrowRight, ArrowUpRight, Instagram } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
-import {
-  LotusOutline,
-  TempleGopuram,
-} from "@/components/illustrations/BknIllustrations";
+import { LotusOutline } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export const metadata: Metadata = {
   title: "About BKN",
@@ -21,7 +19,7 @@ export default function AboutPage() {
     <SiteShell>
       <article>
         {/* Page Header */}
-        <section className="relative overflow-hidden bg-white pt-14 pb-16 lg:pt-24 lg:pb-24 border-b border-[#2D262B]/10">
+        <section className="relative overflow-hidden bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-24 border-b border-[#2D262B]/10">
           <div className="bkn-container relative z-10">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
               <div className="md:col-span-8">
@@ -52,12 +50,19 @@ export default function AboutPage() {
         </section>
 
         {/* Institutional Story & Asymmetric Studio Imagery */}
-        <section className="relative overflow-hidden bg-white bkn-section">
+        <section className="relative overflow-hidden bg-white/70 md:bg-white bkn-section">
           <div
-            className="pointer-events-none select-none hidden lg:block absolute -left-16 bottom-10 w-64 text-[#2D262B]/[0.06]"
+            className="pointer-events-none select-none hidden lg:block absolute left-4 bottom-8 w-72"
+            style={{ opacity: backgroundConfig.pages.about.opacity }}
             aria-hidden="true"
           >
-            <TempleGopuram className="w-full h-auto" />
+            <Image
+              src={backgroundConfig.pages.about.src}
+              alt=""
+              width={500}
+              height={620}
+              className="w-full h-auto object-contain mix-blend-multiply"
+            />
           </div>
 
           <div className="bkn-container relative z-10">
@@ -105,7 +110,7 @@ export default function AboutPage() {
         </section>
 
         {/* Compact Instagram Spotlight */}
-        <section className="bg-white py-10 lg:py-12 border-t border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white py-10 lg:py-12 border-t border-[#2D262B]/10">
           <div className="bkn-container">
             <div className="relative overflow-hidden rounded-[12px] border border-[#B52754]/20 bg-gradient-to-r from-[#FFF2F5] via-[#FFF7F2] to-[#FFF2F5] px-6 py-8 sm:px-10 sm:py-9">
               <div
@@ -145,7 +150,7 @@ export default function AboutPage() {
         </section>
 
         {/* Rhythm & Musical Heritage Strip */}
-        <section className="bg-[#FFF2F5] bkn-section-compact">
+        <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section-compact">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-7">

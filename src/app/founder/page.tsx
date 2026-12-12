@@ -3,7 +3,7 @@ import Image from "next/image";
 import { founderData } from "@/data/founder";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
-import { LotusOutline } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export const metadata: Metadata = {
   title: "Vidushi Smt. Shreya Balaji",
@@ -16,12 +16,19 @@ export default function FounderPage() {
     <SiteShell>
       <article>
         {/* Hero Profile */}
-        <section className="relative overflow-hidden bg-white pt-12 pb-16 lg:pt-20 lg:pb-24 border-b border-[#2D262B]/10">
+        <section className="relative overflow-hidden bg-white/70 md:bg-white pt-12 pb-16 lg:pt-20 lg:pb-24 border-b border-[#2D262B]/10">
           <div
-            className="pointer-events-none select-none hidden lg:block absolute -left-16 top-16 w-72 text-[#FF5E8E]/15"
+            className="pointer-events-none select-none hidden lg:block absolute left-0 top-0 bottom-0 w-96 overflow-hidden"
+            style={{ opacity: 0.14 }}
             aria-hidden="true"
           >
-            <LotusOutline className="w-full h-auto" />
+            <Image
+              src={backgroundConfig.pages.founder.src}
+              alt=""
+              fill
+              sizes="384px"
+              className="object-cover object-left"
+            />
           </div>
 
           <div className="bkn-container relative z-10">
@@ -58,7 +65,7 @@ export default function FounderPage() {
         </section>
 
         {/* Gurus & Academic Excellence */}
-        <section className="bg-[#FFF2F5] bkn-section">
+        <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-5">
@@ -138,7 +145,7 @@ export default function FounderPage() {
         </section>
 
         {/* Media Features & Appreciation */}
-        <section className="bg-white bkn-section border-b border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white bkn-section border-b border-[#2D262B]/10">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               <div className="lg:col-span-6">
@@ -167,7 +174,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54] ">Performance at the Mangalavadya book release ceremony at Gandhi Bhavan</p>
+                  <p className="text-sm leading-relaxed text-[#574C54] ">Performance at the International Aryabhatta Award</p>
                 </div>
 
                 {/* Second Image */}
@@ -179,7 +186,7 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54]" >Performance at the International Aryabhatta Award</p>
+                  <p className="text-sm leading-relaxed text-[#574C54]" >Performance at the Mangalavadya book release ceremony at Gandhi Bhavan</p>
                 </div>
               </div>
             </div>
@@ -187,7 +194,7 @@ export default function FounderPage() {
         </section>
 
         {/* Awards & Accolades */}
-        <section className="bg-white bkn-section border-b border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white bkn-section border-b border-[#2D262B]/10">
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-4">
@@ -235,7 +242,7 @@ export default function FounderPage() {
         </section>
 
         {/* Selected Performances & Prestigious Platforms (Founder) */}
-        <section className="bg-[#FFF2F5] bkn-section">
+        <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section">
           <div className="bkn-container">
             <div className="max-w-2xl mb-10">
               <p className="bkn-label mb-3">Stage Milestones</p>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { TestimonialItem } from "@/data/testimonials";
+import { backgroundConfig } from "@/data/backgrounds";
 
 interface TestimonialsCarouselProps {
   entries: TestimonialItem[];
@@ -31,9 +32,37 @@ export function TestimonialsCarousel({
   return (
     <section
       aria-labelledby="journey-speaks-heading"
-      className="bg-white bkn-section-compact border-t border-[#2D262B]/10"
+      className="relative overflow-hidden bg-white/70 md:bg-white bkn-section-compact border-t border-[#2D262B]/10"
     >
-      <div className="bkn-container">
+      {/* Subtle Left & Right Botanical Lotus Vines */}
+      <div
+        className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-20"
+        style={{ opacity: backgroundConfig.sections.testimonialsVineLeft.opacity }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.testimonialsVineLeft.src}
+          alt=""
+          fill
+          sizes="96px"
+          className="object-cover object-left"
+        />
+      </div>
+      <div
+        className="pointer-events-none select-none hidden xl:block absolute right-0 top-0 bottom-0 w-20"
+        style={{ opacity: backgroundConfig.sections.testimonialsVineRight.opacity }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.testimonialsVineRight.src}
+          alt=""
+          fill
+          sizes="96px"
+          className="object-cover object-right"
+        />
+      </div>
+
+      <div className="bkn-container relative z-10">
         {/* Header Row + Horizontal Scroll Controls */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8 lg:mb-10">
           <div>

@@ -14,7 +14,7 @@ export default function PerformancesPage() {
       {(previewSample) => (
         <article>
           {/* Page Header */}
-          <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+          <section className="bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
             <div className="bkn-container">
               <p className="bkn-label mb-4">BKN Stage &amp; Repertoire</p>
               <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
@@ -39,7 +39,7 @@ export default function PerformancesPage() {
           />
 
           {/* Annual Showcases */}
-          <section className="bg-[#FFF2F5] bkn-section border-t border-[#2D262B]/10">
+          <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section border-t border-[#2D262B]/10">
             <div className="bkn-container">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <div className="lg:col-span-5">
@@ -95,7 +95,7 @@ export default function PerformancesPage() {
           </section>
 
           {/* Other Notable Performance Platforms (Plain List, No Years) */}
-          <section className="bg-white bkn-section border-b border-[#2D262B]/10">
+          <section className="bg-white/70 md:bg-white bkn-section border-b border-[#2D262B]/10">
             <div className="bkn-container">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                 <div className="lg:col-span-5">
@@ -128,7 +128,7 @@ export default function PerformancesPage() {
           </section>
 
           {/* Spreading the Joy of Art — Community Outreach */}
-          <section className="bg-[#FFF2F5] bkn-section border-b border-[#2D262B]/10">
+          <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section border-b border-[#2D262B]/10">
             <div className="bkn-container">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <div className="lg:col-span-6">
@@ -158,7 +158,7 @@ export default function PerformancesPage() {
           </section>
 
           {/* Artistic Collaborations with Brands */}
-          <section className="bg-white bkn-section">
+          <section className="bg-white/70 md:bg-white bkn-section">
             <div className="bkn-container">
               <div className="max-w-2xl mb-12">
                 <p className="bkn-label mb-3">Creative Associations</p>

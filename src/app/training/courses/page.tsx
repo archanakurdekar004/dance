@@ -6,6 +6,7 @@ import { trainingData } from "@/data/training";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
 import { GeometricDancer } from "@/components/illustrations/BknIllustrations";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export const metadata: Metadata = {
   title: "Courses & Curriculum",
@@ -18,7 +19,7 @@ export default function CoursesPage() {
     <SiteShell>
       <article>
         {/* Header */}
-        <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b-2 border-[#2D262B]/30">
+        <section className="bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b-2 border-[#2D262B]/30">
           <div className="bkn-container">
             <p className="bkn-label mb-4">Training · Structured Progression</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
@@ -32,8 +33,22 @@ export default function CoursesPage() {
         </section>
 
         {/* Progressive Three-Level Sequence */}
-        <section className="bg-white bkn-section">
-          <div className="bkn-container space-y-20 lg:space-y-28">
+        <section className="relative overflow-hidden bg-white/70 md:bg-white bkn-section">
+          <div
+            className="pointer-events-none select-none absolute right-0 bottom-0 w-60 sm:w-80 lg:w-96"
+            style={{ opacity: backgroundConfig.sections.coursesPillar.opacity }}
+            aria-hidden="true"
+          >
+            <Image
+              src={backgroundConfig.sections.coursesPillar.src}
+              alt=""
+              width={520}
+              height={520}
+              className="w-full h-auto object-contain"
+            />
+          </div>
+
+          <div className="bkn-container relative z-10 space-y-20 lg:space-y-28">
             {trainingData.levels.map((level, idx) => {
               const reversed = idx % 2 === 1;
               return (
@@ -101,7 +116,7 @@ export default function CoursesPage() {
         </section>
 
         {/* Five Pillars of Curriculum: Nritta, Nritya, Natya, Abhinaya, Tala */}
-        <section className="bg-[#FFF2F5] bkn-section">
+        <section className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section">
           <div className="bkn-container">
             <div className="max-w-2xl mb-14">
               <p className="bkn-label mb-3">Artistic Pillars</p>

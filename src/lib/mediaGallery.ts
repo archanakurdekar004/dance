@@ -10,6 +10,7 @@ const EXCLUDED_GALLERY_FOLDERS = new Set([
   "faculty",
   "founder",
   "testimonials",
+  "background",
 ]);
 
 const PREFERRED_FOLDER_ORDER = [

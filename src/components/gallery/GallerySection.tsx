@@ -11,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { GalleryMediaItem } from "@/data/gallery";
+import { backgroundConfig } from "@/data/backgrounds";
 
 interface GallerySectionProps {
   items: GalleryMediaItem[];
@@ -87,7 +88,7 @@ export function GallerySection({
         if (idx !== -1)
           setLightboxItem(
             displayedItems[
-              (idx - 1 + displayedItems.length) % displayedItems.length
+            (idx - 1 + displayedItems.length) % displayedItems.length
             ]
           );
       }
@@ -110,9 +111,37 @@ export function GallerySection({
   return (
     <section
       aria-labelledby={isHomeTeaser ? "gallery-home-heading" : undefined}
-      className="bg-white bkn-section"
+      className="relative overflow-hidden bg-white/70 md:bg-white bkn-section"
     >
-      <div className="bkn-container">
+      {/* Subtle Left & Right Botanical Lotus Vines */}
+      <div
+        className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-20"
+        style={{ opacity: backgroundConfig.sections.galleryVineLeft.opacity }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.galleryVineLeft.src}
+          alt=""
+          fill
+          sizes="96px"
+          className="object-cover object-left"
+        />
+      </div>
+      <div
+        className="pointer-events-none select-none hidden xl:block absolute right-0 top-0 bottom-0 w-20"
+        style={{ opacity: backgroundConfig.sections.galleryVineRight.opacity }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.galleryVineRight.src}
+          alt=""
+          fill
+          sizes="96px"
+          className="object-cover object-right"
+        />
+      </div>
+
+      <div className="bkn-container relative z-10">
         {isHomeTeaser && (
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl">
@@ -172,11 +201,10 @@ export function GallerySection({
                   role="tab"
                   aria-selected={isSelected}
                   onClick={() => setActiveCategory(cat)}
-                  className={`min-h-[44px] px-4 py-2 rounded-[6px] text-sm font-medium transition-colors ${
-                    isSelected
+                  className={`min-h-[44px] px-4 py-2 rounded-[6px] text-sm font-medium transition-colors ${isSelected
                       ? "bg-[#B52754] text-white"
                       : "border border-[#2D262B]/18 text-[#2D262B] hover:border-[#B52754] hover:text-[#B52754] hover:bg-[#FFF2F5]"
-                  }`}
+                    }`}
                 >
                   {cat}
                 </button>
@@ -237,59 +265,59 @@ export function GallerySection({
             </div>
           )
         ) : /* GALLERY PAGE: All photos & videos by folder (Zero text captions) */
-        displayedItems.length === 0 ? (
-          <div className="py-16 border-t border-b border-[#2D262B]/12">
-            <p className="font-serif text-2xl text-[#2D262B]">
-              No media found in this folder.
-            </p>
-          </div>
-        ) : (
-          <div className="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5">
-            {displayedItems.map((item) => (
-              <div key={item.id} className="break-inside-avoid group">
-                <button
-                  type="button"
-                  onClick={() => setLightboxItem(item)}
-                  aria-label={
-                    item.type === "video"
-                      ? "Play video in fullscreen view"
-                      : "Open photograph in fullscreen view"
-                  }
-                  className="w-full block focus-visible:outline-2 focus-visible:outline-[#B52754] rounded-[8px] overflow-hidden bg-[#FFF2F5]/50 border border-[#2D262B]/8"
-                >
-                  {item.type === "image" ? (
-                    <Image
-                      src={item.src}
-                      alt={item.alt}
-                      width={900}
-                      height={700}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="w-full h-auto object-contain transition-transform duration-500 ease-classical group-hover:scale-[1.02]"
-                    />
-                  ) : (
-                    <div className="relative bg-[#1A1518]">
-                      <video
+          displayedItems.length === 0 ? (
+            <div className="py-16 border-t border-b border-[#2D262B]/12">
+              <p className="font-serif text-2xl text-[#2D262B]">
+                No media found in this folder.
+              </p>
+            </div>
+          ) : (
+            <div className="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5">
+              {displayedItems.map((item) => (
+                <div key={item.id} className="break-inside-avoid group">
+                  <button
+                    type="button"
+                    onClick={() => setLightboxItem(item)}
+                    aria-label={
+                      item.type === "video"
+                        ? "Play video in fullscreen view"
+                        : "Open photograph in fullscreen view"
+                    }
+                    className="w-full block focus-visible:outline-2 focus-visible:outline-[#B52754] rounded-[8px] overflow-hidden bg-[#FFF2F5]/50 border border-[#2D262B]/8"
+                  >
+                    {item.type === "image" ? (
+                      <Image
                         src={item.src}
-                        muted
-                        playsInline
-                        preload="metadata"
-                        className="w-full h-auto max-h-[420px] object-contain"
+                        alt={item.alt}
+                        width={900}
+                        height={700}
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="w-full h-auto object-contain transition-transform duration-500 ease-classical group-hover:scale-[1.02]"
                       />
-                      <div className="pointer-events-none absolute inset-0 bg-[#2D262B]/25 flex items-center justify-center">
-                        <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white/95 text-[#B52754]">
-                          <Play
-                            className="w-6 h-6 ml-0.5"
-                            aria-hidden="true"
-                          />
-                        </span>
+                    ) : (
+                      <div className="relative bg-[#1A1518]">
+                        <video
+                          src={item.src}
+                          muted
+                          playsInline
+                          preload="metadata"
+                          className="w-full h-auto max-h-[420px] object-contain"
+                        />
+                        <div className="pointer-events-none absolute inset-0 bg-[#2D262B]/25 flex items-center justify-center">
+                          <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white/95 text-[#B52754]">
+                            <Play
+                              className="w-6 h-6 ml-0.5"
+                              aria-hidden="true"
+                            />
+                          </span>
+                        </div>
                       </div>
-                    </div>
-                  )}
-                </button>
-              </div>
-            ))}
-          </div>
-        )}
+                    )}
+                  </button>
+                </div>
+              ))}
+            </div>
+          )}
       </div>
 
       {/* Accessible Fullscreen Lightbox (No text descriptions) */}
@@ -321,7 +349,7 @@ export function GallerySection({
                 );
                 setLightboxItem(
                   displayedItems[
-                    (idx - 1 + displayedItems.length) % displayedItems.length
+                  (idx - 1 + displayedItems.length) % displayedItems.length
                   ]
                 );
               }}

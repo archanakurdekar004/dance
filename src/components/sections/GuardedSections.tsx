@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { facultyData, sampleFacultyData } from "@/data/faculty";
 import { testimonialsData, sampleTestimonialsData } from "@/data/testimonials";
 import { TestimonialsCarousel } from "./TestimonialsCarousel";
+import { backgroundConfig } from "@/data/backgrounds";
 
 export function FacultyHomeTeaser({
   previewSample = false,
@@ -26,9 +27,24 @@ export function FacultyHomeTeaser({
   return (
     <section
       aria-labelledby="faculty-home-heading"
-      className="bg-white bkn-section border-t border-[#2D262B]/10"
+      className="relative overflow-hidden bg-white/70 md:bg-white bkn-section border-t border-[#2D262B]/10"
     >
-      <div className="bkn-container">
+      {/* Lotus Background (visible on mobile and desktop) */}
+      <div
+        className="pointer-events-none select-none absolute right-0 bottom-0 w-52 sm:w-64 xl:w-80"
+        style={{ opacity: backgroundConfig.sections.facultyHeritage.opacity }}
+        aria-hidden="true"
+      >
+        <Image
+          src={backgroundConfig.sections.facultyHeritage.src}
+          alt=""
+          width={520}
+          height={520}
+          className="w-full h-auto object-contain scale-x-[-1]"
+        />
+      </div>
+
+      <div className="bkn-container relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <p className="bkn-label mb-3">

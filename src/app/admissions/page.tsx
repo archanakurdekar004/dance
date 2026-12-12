@@ -18,7 +18,7 @@ export default function AdmissionsPage() {
     <SiteShell>
       <article>
         {/* Header */}
-        <section className="bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white pt-14 pb-16 lg:pt-24 lg:pb-20 border-b border-[#2D262B]/10">
           <div className="bkn-container">
             <p className="bkn-label mb-4">Bengaluru Centres &amp; Enrolment</p>
             <h1 className="bkn-page-title font-serif text-[#2D262B] max-w-3xl">
@@ -34,7 +34,7 @@ export default function AdmissionsPage() {
         </section>
 
         {/* Three Bengaluru Teaching Centres */}
-        <section className="bg-white bkn-section border-b border-[#2D262B]/10">
+        <section className="bg-white/70 md:bg-white bkn-section border-b border-[#2D262B]/10">
           <div className="bkn-container">
             <div className="max-w-2xl mb-12">
               <p className="bkn-label mb-3">Teaching Centres</p>
@@ -141,7 +141,7 @@ export default function AdmissionsPage() {
         {/* Admission Steps & Enquiry Form */}
         <section
           id="admission-enquiry-form"
-          className="bg-[#FFF2F5] bkn-section"
+          className="bg-[#FFF2F5]/75 md:bg-[#FFF2F5] bkn-section"
         >
           <div className="bkn-container">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">

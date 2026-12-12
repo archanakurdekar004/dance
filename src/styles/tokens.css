@@ -8,7 +8,8 @@
   --color-rosewater: #fff2f5;
   --color-rosewater-deep: #ffe5ec;
   --color-lotus: #ff5e8e;
-  --color-lotus-accessible: #b52754; /* WCAG AA >= 5.7:1 on #FFFFFF & #FFF2F5 */
+  --color-lotus-accessible: #b52754;
+  /* WCAG AA >= 5.7:1 on #FFFFFF & #FFF2F5 */
   --color-lotus-hover: #991d44;
   --color-apricot: #ffaa64;
   --color-apricot-muted: rgba(255, 170, 100, 0.24);
@@ -19,17 +20,25 @@
   --color-hairline-strong: rgba(45, 38, 43, 0.22);
 
   /* Typography Scale (Prompt §04) */
-  --text-hero: clamp(2.625rem, 4.5vw + 1rem, 5.5rem); /* 42px -> 88px */
-  --text-page: clamp(2.375rem, 3.2vw + 1rem, 4.5rem); /* 38px -> 72px */
-  --text-section: clamp(2rem, 2.5vw + 0.85rem, 3.5rem); /* 32px -> 56px */
-  --text-subheading: clamp(1.5rem, 1.4vw + 0.85rem, 2.125rem); /* 24px -> 34px */
-  --text-body: clamp(1rem, 0.25vw + 0.94rem, 1.125rem); /* 16px -> 18px */
-  --text-label: 0.75rem; /* 12px */
+  --text-hero: clamp(2.625rem, 4.5vw + 1rem, 5.5rem);
+  /* 42px -> 88px */
+  --text-page: clamp(2.375rem, 3.2vw + 1rem, 4.5rem);
+  /* 38px -> 72px */
+  --text-section: clamp(2rem, 2.5vw + 0.85rem, 3.5rem);
+  /* 32px -> 56px */
+  --text-subheading: clamp(1.5rem, 1.4vw + 0.85rem, 2.125rem);
+  /* 24px -> 34px */
+  --text-body: clamp(1rem, 0.25vw + 0.94rem, 1.125rem);
+  /* 16px -> 18px */
+  --text-label: 0.75rem;
+  /* 12px */
 
   /* Spacing System (8px base, Prompt §06) */
   --container-max: 1440px;
-  --gutter-page: clamp(1.25rem, 5vw, 5.5rem); /* 20px mobile -> 88px desktop */
-  --space-section: clamp(4rem, 8vw, 8.5rem); /* 64px mobile -> 136px desktop */
+  --gutter-page: clamp(1.25rem, 5vw, 5.5rem);
+  /* 20px mobile -> 88px desktop */
+  --space-section: clamp(4rem, 8vw, 8.5rem);
+  /* 64px mobile -> 136px desktop */
   --space-section-compact: clamp(3rem, 5.5vw, 5.5rem);
 
   /* Radii (Prompt §06: sharp corners or subtle 4-16px) */

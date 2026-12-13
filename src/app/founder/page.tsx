@@ -164,9 +164,12 @@ export default function FounderPage() {
                   ))}
                 </ul>
               </div>
-              <div className="lg:col-span-6 grid grid-cols-1 gap-5 items-start">
-                {/* First Image */}
-                <div className="w-full max-w-[300px] mx-auto overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+
+
+              <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5 items-start">
+
+                {/* Image 1 */}
+                <div className="flex flex-col overflow-hidden rounded-[8px] border border-[#2D262B]/10 bg-[#FFF2F5]">
                   <Image
                     src={founderData.portraits.lotusSeated.src}
                     alt={founderData.portraits.lotusSeated.alt}
@@ -174,11 +177,13 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54] ">A cherished moment with the legendary cine artist, Smt. Bharathi Vishnuvardhan, at the prestigious Aryabhatta Awards Ceremony.</p>
+                  <p className="p-3 text-sm leading-relaxed text-[#574C54]">
+                    A cherished moment at the prestigious Aryabhatta ceremony.
+                  </p>
                 </div>
 
-                {/* Second Image */}
-                <div className="w-full max-w-[300px] mx-auto overflow-hidden rounded-[8px] bg-[#FFF2F5]">
+                {/* Image 2 */}
+                <div className="flex flex-col overflow-hidden rounded-[8px] border border-[#2D262B]/10 bg-[#FFF2F5]">
                   <Image
                     src={founderData.portraits.abhinayaMonochrome.src}
                     alt={founderData.portraits.abhinayaMonochrome.alt}
@@ -186,9 +191,42 @@ export default function FounderPage() {
                     height={980}
                     className="w-full h-auto object-contain"
                   />
-                  <p className="text-sm leading-relaxed text-[#574C54]" >A memorable moment with the Hon’ble former and present Chief Ministers of Karnataka at the Mangalavadya book release ceremony.</p>
+                  <p className="p-3 text-sm leading-relaxed text-[#574C54]">
+                    A memorable moment with the Hon’ble former and present Chief Ministers of Karnataka at the Mangalavadya book release ceremony.
+                  </p>
                 </div>
+
+                {/* Image 3 */}
+                <div className="flex flex-col overflow-hidden rounded-[8px] border border-[#2D262B]/10 bg-[#FFF2F5]">
+                  <Image
+                    src="/media/founder/papercutting.jpeg"
+                    alt="Bharatanatyam Arangetram newspaper feature"
+                    width={700}
+                    height={980}
+                    className="w-full h-auto object-contain"
+                  />
+                  <p className="p-3 text-sm leading-relaxed text-[#574C54]">
+                    Shreya presented her Bharatanatyam Arangetram at the prestigious Gayana Samaja, Bengaluru, in 2015. The occasion was featured in Deccan Herald.
+                  </p>
+                </div>
+
+                {/* Image 4 */}
+                <div className="flex flex-col overflow-hidden rounded-[8px] border border-[#2D262B]/10 bg-[#FFF2F5]">
+                  <Image
+                    src="/media/founder/media 2.jpeg"
+                    alt="Bharatanatyam performance at Bharatiya Vidya Bhavan"
+                    width={700}
+                    height={980}
+                    className="w-full h-auto object-contain"
+                  />
+                  <p className="p-3 text-sm leading-relaxed text-[#574C54]">
+                    Shreya’s Bharatanatyam performance at Bharatiya Vidya Bhavan, presented under the aegis of ICCR (Indian Council for Cultural Relations).
+                  </p>
+                </div>
+
               </div>
+
+
             </div>
           </div>
         </section>

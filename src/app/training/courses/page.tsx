@@ -5,7 +5,6 @@ import { ArrowRight } from "lucide-react";
 import { trainingData } from "@/data/training";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Buttons";
-import { GeometricDancer } from "@/components/illustrations/BknIllustrations";
 import { backgroundConfig } from "@/data/backgrounds";
 
 export const metadata: Metadata = {

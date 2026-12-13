@@ -5,22 +5,7 @@ import { GalleryMediaItem } from "@/data/gallery";
 const IMAGE_EXTS = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
 const VIDEO_EXTS = new Set([".mp4", ".webm", ".mov"]);
 
-const EXCLUDED_GALLERY_FOLDERS = new Set([
-  "sliding",
-  "faculty",
-  "founder",
-  "testimonials",
-  "background",
-]);
-
-const PREFERRED_FOLDER_ORDER = [
-  "performance",
-  "annual-day",
-  "brand-collab",
-  "classes",
-  "exams",
-  "upcoming",
-];
+const IMPORTANT_GALLERY_FOLDER = "important gallery section";
 
 function getMediaType(filename: string): "image" | "video" | null {
   const ext = path.extname(filename).toLowerCase();
@@ -59,60 +44,39 @@ export function getGalleryMedia(): {
   categories: string[];
   items: GalleryMediaItem[];
 } {
-  const mediaRoot = path.join(process.cwd(), "public", "media");
-  if (!fs.existsSync(mediaRoot)) {
+  const galleryDir = path.join(
+    process.cwd(),
+    "public",
+    "media",
+    IMPORTANT_GALLERY_FOLDER
+  );
+  if (!fs.existsSync(galleryDir)) {
     return { categories: ["All"], items: [] };
   }
 
-  const dirs = fs
-    .readdirSync(mediaRoot, { withFileTypes: true })
-    .filter(
-      (d) =>
-        d.isDirectory() &&
-        !EXCLUDED_GALLERY_FOLDERS.has(d.name.toLowerCase())
-    )
+  const files = fs
+    .readdirSync(galleryDir, { withFileTypes: true })
+    .filter((d) => d.isFile())
     .map((d) => d.name)
-    .sort((a, b) => {
-      const ia = PREFERRED_FOLDER_ORDER.indexOf(a);
-      const ib = PREFERRED_FOLDER_ORDER.indexOf(b);
-      if (ia !== -1 && ib !== -1) return ia - ib;
-      if (ia !== -1) return -1;
-      if (ib !== -1) return 1;
-      return a.localeCompare(b);
-    });
+    .sort((a, b) =>
+      a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" })
+    );
 
   const items: GalleryMediaItem[] = [];
-  const activeFolders: string[] = [];
-
-  for (const folder of dirs) {
-    const folderPath = path.join(mediaRoot, folder);
-    const files = fs
-      .readdirSync(folderPath, { withFileTypes: true })
-      .filter((d) => d.isFile())
-      .map((d) => d.name)
-      .sort((a, b) => a.localeCompare(b));
-
-    let folderHasMedia = false;
-    files.forEach((file, idx) => {
-      const type = getMediaType(file);
-      if (!type) return;
-      folderHasMedia = true;
-      items.push({
-        id: `${folder}-${idx}`,
-        type,
-        src: `/media/${folder}/${file}`,
-        alt: `Brundavana Kalanikethana — ${folder}`,
-        category: folder,
-      });
+  files.forEach((file, idx) => {
+    const type = getMediaType(file);
+    if (!type) return;
+    items.push({
+      id: `important-gallery-${idx}`,
+      type,
+      src: encodeURI(`/media/${IMPORTANT_GALLERY_FOLDER}/${file}`),
+      alt: `Brundavana Kalanikethana gallery moment ${idx + 1}`,
+      category: "All",
     });
-
-    if (folderHasMedia) {
-      activeFolders.push(folder);
-    }
-  }
+  });
 
   return {
-    categories: ["All", ...activeFolders],
+    categories: ["All"],
     items,
   };
 }

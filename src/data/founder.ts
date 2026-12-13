@@ -33,7 +33,7 @@ export const founderData = {
       alt: "Vidushi Smt. Shreya Balaji performing a classical Bharatanatyam posture in gold and maroon costume with salangai",
     },
     lotusSeated: {
-      src: "/media/founder/Performance 1.jpeg",
+      src: "/media/founder/bharathi.jpeg",
       alt: "Vidushi Smt. Shreya Balaji seated gracefully with a pink lotus blossom in classical Bharatanatyam attire",
     },
     abhinayaMonochrome: {
@@ -41,7 +41,7 @@ export const founderData = {
       alt: "Expressive monochrome close-up of Vidushi Smt. Shreya Balaji demonstrating classical Bharatanatyam eye and hand mudras",
     },
     awardMentorship: {
-      src: "/media/founder/shreya-award-ceremony.jpg",
+      src: "/media/founder/award.jpeg",
       alt: "Vidushi Smt. Shreya Balaji in Bharatanatyam attire at a cultural awards ceremony",
     },
   },
@@ -62,6 +62,7 @@ export const founderData = {
   ],
   performancesAndRecognition: [
     "Shreya has participated in numerous prestigious cultural platforms and has been featured across various television networks, including Udaya TV, Suvarna TV, Chinnara Loka and Putani Power, among others.",
+    "Shreya was honoured to be part of the spectacular grand opening of the Nita Mukesh Ambani Cultural Centre (NMACC) — an iconic celebration that brought together some of the biggest names from Bollywood and Hollywood, receiving admiration for its grandeur, artistry and world-class experience.",
     "In recognition of her artistic merit, she was selected as a B-Grade Artist of Doordarshan in 2024.",
   ],
   beyondDanceFloor:

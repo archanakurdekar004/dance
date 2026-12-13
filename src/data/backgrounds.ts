@@ -17,7 +17,7 @@ export const backgroundConfig = {
   pages: {
     about: {
       src: "/media/lotus bg.jpeg",
-      opacity: 0.6,
+      opacity: 0.25,
     },
     founder: {
       src: "/media/founder/transparency 2.jpeg",
@@ -35,7 +35,7 @@ export const backgroundConfig = {
     },
     rootsLotusVine: {
       src: "/media/BACKGROUND/FLOWER RIGHTCORNER.png",
-      opacity: 0.25,
+      opacity: 0.5,
     },
     founderLotus: {
       src: "/media/BACKGROUND/Elegant Lotus and Bharatanatyam Heritage.png",

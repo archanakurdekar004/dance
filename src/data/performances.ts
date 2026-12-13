@@ -78,9 +78,9 @@ export const performancesIntro = {
       },
     },
     {
-      name: "Angulam, curated by Josika",
+      name: "Angulam, curated by Josika & Mayakriya Silver",
       description:
-        "A creative collaboration with Angulam, a practice-saree brand curated by Josika, featuring the senior dancers of BKN. It brought together the elegance of traditional Indian textiles and the timeless aesthetics of Bharatanatyam.",
+        "Brundavana Kalanikethana (BKN) collaborated with Angulam, a practice-saree brand curated by Josika, and Mayakriya Silver, a 925 sterling silver jewellery brand, in a creative celebration of tradition and artistry. The collaboration beautifully brought together the elegance of Indian textiles and the charm of silver jewellery, showcased through the grace and timeless aesthetics of Bharatanatyam.",
       image: {
         src: "/media/brand-collab/angulam-steps-mudras.jpg",
         alt: "Senior BKN dancers in Angulam handloom practice sarees seated on carved stone steps in classical mudras",
@@ -225,7 +225,7 @@ export const performancesData: PerformanceItem[] = [
     category: "Festivals & Cultural Events",
     featuredOnHome: true,
     image: {
-      src: "/media/performance/Nupura Naada.jpeg",
+      src: "/media/performance/nupuranada.jpeg",
       alt: "Vidushi Shreya Balaji with BKN dancers at Nupura Naada Dance Festival",
     },
     galleryCategory: "performance",

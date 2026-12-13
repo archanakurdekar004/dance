@@ -22,7 +22,7 @@ export const branchesData: BranchInfo[] = [
     classTimings: null,
     contactPerson: null,
     mapsQuery:
-      "https://www.google.com/maps/search/?api=1&query=%23153%2F5+6th+A+Main+Thyagaraja+Nagar+Behind+Vajrakshetra+Temple+Bengaluru",
+      "https://www.google.com/maps/place/Brundavana+Kalanikethana/@12.9326901,77.564965,18z/data=!3m1!4b1!4m6!3m5!1s0x3bae15005b3c4dd1:0x67656233a6a5299f!8m2!3d12.9326901!4d77.5662525!16s%2Fg%2F11xp1p1r4v?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
   },
   {
     id: "basaveshwaranagar",

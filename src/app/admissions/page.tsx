@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { admissionsData, branchesData } from "@/data/branches";
-import { backgroundConfig } from "@/data/backgrounds";
 import { siteConfig } from "@/data/site";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { AdmissionForm } from "@/components/admissions/AdmissionForm";
-import { GeometricDancer } from "@/components/illustrations/BknIllustrations";
 
 export const metadata: Metadata = {
   title: "Branches & Admissions",

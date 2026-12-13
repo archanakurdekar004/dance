@@ -185,8 +185,8 @@ export function GallerySection({
           </div>
         )}
 
-        {/* Folder Category Filters (Gallery Page Only) */}
-        {!isHomeTeaser && (
+        {/* Folder Category Filters (Gallery Page Only, hidden when only one view exists) */}
+        {!isHomeTeaser && categories.length > 1 && (
           <div
             role="tablist"
             aria-label="Filter gallery by folder"
@@ -272,9 +272,9 @@ export function GallerySection({
               </p>
             </div>
           ) : (
-            <div className="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {displayedItems.map((item) => (
-                <div key={item.id} className="break-inside-avoid group">
+                <div key={item.id} className="group">
                   <button
                     type="button"
                     onClick={() => setLightboxItem(item)}
@@ -283,25 +283,24 @@ export function GallerySection({
                         ? "Play video in fullscreen view"
                         : "Open photograph in fullscreen view"
                     }
-                    className="w-full block focus-visible:outline-2 focus-visible:outline-[#B52754] rounded-[8px] overflow-hidden bg-[#FFF2F5]/50 border border-[#2D262B]/8"
+                    className="relative w-full aspect-square block focus-visible:outline-2 focus-visible:outline-[#B52754] rounded-[8px] overflow-hidden bg-[#FFF2F5]/50 border border-[#2D262B]/8"
                   >
                     {item.type === "image" ? (
                       <Image
                         src={item.src}
                         alt={item.alt}
-                        width={900}
-                        height={700}
+                        fill
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                        className="w-full h-auto object-contain transition-transform duration-500 ease-classical group-hover:scale-[1.02]"
+                        className="object-cover object-top transition-transform duration-500 ease-classical group-hover:scale-[1.02]"
                       />
                     ) : (
-                      <div className="relative bg-[#1A1518]">
+                      <div className="relative w-full h-full bg-[#1A1518]">
                         <video
                           src={item.src}
                           muted
                           playsInline
                           preload="metadata"
-                          className="w-full h-auto max-h-[420px] object-contain"
+                          className="w-full h-full object-cover"
                         />
                         <div className="pointer-events-none absolute inset-0 bg-[#2D262B]/25 flex items-center justify-center">
                           <span className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-white/95 text-[#B52754]">

@@ -41,6 +41,8 @@ export function HomePageContent({
             className="relative z-10 min-h-[100svh] flex items-center overflow-hidden bg-[#0C090B] text-white pt-32 pb-16 lg:pt-36 lg:pb-24"
           >
             {/* Full-Screen Stage Photograph */}
+
+            {/* Full-Screen Stage Photograph */}
             <Image
               src={siteConfig.hero.image.src}
               alt={siteConfig.hero.image.alt}
@@ -48,8 +50,15 @@ export function HomePageContent({
               priority
               quality={95}
               sizes="(max-width: 768px) 220vw, 100vw"
-              className="object-cover object-[76%_center] md:object-right"
+              className="
+    object-cover
+    object-[76%_center]
+    md:object-[85%_top]
+    lg:object-[90%_top]
+    xl:object-[100%_top]
+  "
             />
+
 
             {/* Editorial Dark Gradient Scrims for Legible Typography without obscuring dancer */}
             <div
@@ -185,6 +194,20 @@ export function HomePageContent({
 
             <div
               className="pointer-events-none select-none hidden xl:block absolute left-0 top-0 bottom-0 w-24"
+              style={{ opacity: backgroundConfig.sections.rootsLotusVine.opacity }}
+              aria-hidden="true"
+            >
+              <Image
+                src={backgroundConfig.sections.rootsLotusVine.src}
+                alt=""
+                fill
+                sizes="96px"
+                className="object-cover object-left"
+              />
+            </div>
+
+            <div
+              className="pointer-events-none select-none hidden xl:block absolute right-0 top-0 bottom-0 w-24"
               style={{ opacity: backgroundConfig.sections.rootsLotusVine.opacity }}
               aria-hidden="true"
             >

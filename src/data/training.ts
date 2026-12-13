@@ -80,7 +80,7 @@ export const trainingData = {
         "Stage readiness and concert presentation",
       ],
       image: {
-        src: "/media/performance/annual day 2.jpeg",
+        src: "/media/classes/advance.jpeg",
         alt: "Advanced BKN ensemble performing synchronized Bharatanatyam choreography on stage",
       },
 
@@ -165,7 +165,7 @@ export const trainingData = {
     ],
     images: [
       {
-        src: "/media/exams/exam-students-outdoor.jpg",
+        src: "/media/exams/examination.jpeg",
         alt: "Vidushi Shreya Balaji with BKN students in traditional practice sarees ahead of examinations",
       },
       {

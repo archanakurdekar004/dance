@@ -140,22 +140,48 @@ export function UpcomingPerformancesSection({
                 const icsUri = buildPerformanceIcsDataUri(item);
                 const isLead = idx === 0;
 
-                if (item.posterOnly && item.image) {
+                const posterList =
+                  item.images && item.images.length > 0
+                    ? item.images
+                    : item.image
+                      ? [item.image]
+                      : [];
+
+                if (item.posterOnly && posterList.length > 0) {
                   return (
                     <li key={item.id} className="py-6 lg:py-8">
                       <h3 className="sr-only">{item.title}</h3>
                       <time dateTime={item.date} className="sr-only">
                         {formatted.primary}
                       </time>
-                      <div className="max-w-[240px] sm:max-w-[280px] overflow-hidden rounded-[8px] border border-[#2D262B]/12 bg-white">
-                        <Image
-                          src={item.image.src}
-                          alt={item.image.alt}
-                          width={1024}
-                          height={1536}
-                          className="w-full h-auto object-contain"
-                        />
-                      </div>
+                      {posterList.length === 1 ? (
+                        <div className="max-w-[240px] sm:max-w-[280px] overflow-hidden rounded-[8px] border border-[#2D262B]/12 bg-white">
+                          <Image
+                            src={posterList[0].src}
+                            alt={posterList[0].alt}
+                            width={posterList[0].width ?? 1024}
+                            height={posterList[0].height ?? 1536}
+                            className="w-full h-auto object-contain"
+                          />
+                        </div>
+                      ) : (
+                        <div className="flex flex-col sm:flex-row sm:items-center gap-5 lg:gap-6">
+                          {posterList.map((poster) => (
+                            <div
+                              key={poster.src}
+                              className="w-full sm:w-auto max-w-[460px] sm:max-w-none overflow-hidden rounded-[8px] border border-[#2D262B]/12 bg-white"
+                            >
+                              <Image
+                                src={poster.src}
+                                alt={poster.alt}
+                                width={poster.width ?? 1200}
+                                height={poster.height ?? 1400}
+                                className="w-full sm:w-auto h-auto sm:h-[260px] md:h-[300px] lg:h-[320px] object-contain"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      )}
                     </li>
                   );
                 }

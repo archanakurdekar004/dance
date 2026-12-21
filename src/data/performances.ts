@@ -21,7 +21,15 @@ export interface PerformanceItem {
   image?: {
     src: string;
     alt: string;
+    width?: number;
+    height?: number;
   };
+  images?: {
+    src: string;
+    alt: string;
+    width?: number;
+    height?: number;
+  }[];
   galleryCategory?: string;
   directionsUrl?: string;
   externalUrl?: string;
@@ -104,6 +112,30 @@ export const performancesIntro = {
  * Entries with year-only ("2026") or year-month ("2026-12") dates are always treated as Previous.
  */
 export const performancesData: PerformanceItem[] = [
+  {
+    id: "2026-medai-margazhi-samanvaya",
+    title: "Medai Margazhi — Samanvaya",
+    date: "2026-12-25",
+    time: "5:00 PM to 6:00 PM IST",
+    venue: "MEDAI Bengaluru",
+    location: "Richmond Town, Bengaluru",
+    category: "Festivals & Cultural Events",
+    posterOnly: true,
+    images: [
+      {
+        src: "/media/upcoming/samanvaya-landscape.jpg",
+        alt: "Medai Margazhi — Samanvaya by Vid. Smt. Shreya Balaji on 25 December 2026 at 5:00 PM at MEDAI Bengaluru",
+        width: 1192,
+        height: 647,
+      },
+      {
+        src: "/media/upcoming/samanvaya-portrait.jpg",
+        alt: "Samanvaya — Sacred union of Movement and Meaning, Medai Margazhi presents Vid. Smt. Shreya Balaji on Friday, 25 December, 5 PM to 6 PM at Richmond Town, Bengaluru (Tickets on kynhood.com)",
+        width: 1087,
+        height: 1425,
+      },
+    ],
+  },
   {
     id: "2026-swanaadam-festival",
     title: "Swanaadam — Festival of Arts",

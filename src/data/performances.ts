@@ -134,7 +134,7 @@ export const performancesData: PerformanceItem[] = [
   // 2026
   {
     id: "2026-tirumala-pallavotsava",
-    title: "Annual Srivari Pallavotsava",
+    title: "Tirumala Tirupathi Devasthanam srivari Pallavotsava",
     date: "2026",
     venue: "Annual Srivari Pallavotsava",
     location: "Tirumala",
@@ -150,7 +150,7 @@ export const performancesData: PerformanceItem[] = [
   },
   {
     id: "2026-udupi-ranjangana",
-    title: "Ranjangana, Sri Krishna Temple",
+    title: "Rajangana, Sri Krishna Temple",
     date: "2026",
     venue: "Organised by Shiroor Matha",
     location: "Udupi",

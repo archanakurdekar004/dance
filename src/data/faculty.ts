@@ -44,7 +44,7 @@ export const facultyData: FacultyMember[] = [
 
 
     academicPursuits:
-      "Alongside her artistic pursuits, Tejaswini is currently pursuing her Master’s degree in Clinical and Forensic Psychology at RV University. Her diverse interests reflect her commitment to continuous learning, creativity and personal development.",
+      "Alongside her artistic pursuits, Tejaswini is currently pursuing her Master’s degree in Forensic Psychology at RV University. Her diverse interests reflect her commitment to continuous learning, creativity and personal development.",
     closingNote:
       "With a strong foundation in classical dance, extensive stage experience and a passion for artistic expression, Tejaswini continues to contribute to the field of Bharatanatyam while inspiring an appreciation for India’s rich cultural heritage.",
     photo: {
